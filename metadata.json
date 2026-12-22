@@ -1,0 +1,6 @@
+{
+  "name": "不生，是不想還是不敢？",
+  "description": "淡江大學大眾傳播學系「光宗耀組」互動式資料新聞專題：從 2015–2025 台灣新生兒趨勢到 360 則社群聲音，拆解不想生與不敢生的距離。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

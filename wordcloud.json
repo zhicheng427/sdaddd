@@ -1,0 +1,8827 @@
+{
+  "全部__全部": {
+    "sampleCount": 253,
+    "words": [
+      {
+        "text": "小孩",
+        "value": 114,
+        "docCount": 62,
+        "commentIds": [
+          "C005",
+          "C021",
+          "C025",
+          "C028",
+          "C043"
+        ]
+      },
+      {
+        "text": "台灣",
+        "value": 87,
+        "docCount": 31,
+        "commentIds": [
+          "C004",
+          "C015",
+          "C036",
+          "C049",
+          "C058"
+        ]
+      },
+      {
+        "text": "少子化",
+        "value": 71,
+        "docCount": 41,
+        "commentIds": [
+          "C004",
+          "C005",
+          "C006",
+          "C010",
+          "C014"
+        ]
+      },
+      {
+        "text": "代工",
+        "value": 44,
+        "docCount": 6,
+        "commentIds": [
+          "C004",
+          "C036",
+          "C073",
+          "C082",
+          "C110"
+        ]
+      },
+      {
+        "text": "孩子",
+        "value": 44,
+        "docCount": 32,
+        "commentIds": [
+          "C076",
+          "C082",
+          "C116",
+          "C122",
+          "C125"
+        ]
+      },
+      {
+        "text": "生小孩",
+        "value": 42,
+        "docCount": 35,
+        "commentIds": [
+          "C015",
+          "C021",
+          "C034",
+          "C043",
+          "C050"
+        ]
+      },
+      {
+        "text": "文化",
+        "value": 38,
+        "docCount": 8,
+        "commentIds": [
+          "C004",
+          "C073",
+          "C096",
+          "C110",
+          "C152"
+        ]
+      },
+      {
+        "text": "生活",
+        "value": 35,
+        "docCount": 25,
+        "commentIds": [
+          "C004",
+          "C014",
+          "C028",
+          "C071",
+          "C073"
+        ]
+      },
+      {
+        "text": "問題",
+        "value": 33,
+        "docCount": 20,
+        "commentIds": [
+          "C027",
+          "C038",
+          "C055",
+          "C071",
+          "C076"
+        ]
+      },
+      {
+        "text": "房價",
+        "value": 32,
+        "docCount": 21,
+        "commentIds": [
+          "C004",
+          "C019",
+          "C038",
+          "C055",
+          "C076"
+        ]
+      },
+      {
+        "text": "社會",
+        "value": 31,
+        "docCount": 17,
+        "commentIds": [
+          "C004",
+          "C010",
+          "C046",
+          "C047",
+          "C096"
+        ]
+      },
+      {
+        "text": "毒物",
+        "value": 31,
+        "docCount": 4,
+        "commentIds": [
+          "C004",
+          "C073",
+          "C110",
+          "C295"
+        ]
+      },
+      {
+        "text": "人口",
+        "value": 31,
+        "docCount": 20,
+        "commentIds": [
+          "C004",
+          "C006",
+          "C027",
+          "C048",
+          "C068"
+        ]
+      },
+      {
+        "text": "教育",
+        "value": 31,
+        "docCount": 23,
+        "commentIds": [
+          "C027",
+          "C043",
+          "C058",
+          "C075",
+          "C076"
+        ]
+      },
+      {
+        "text": "生育率",
+        "value": 30,
+        "docCount": 24,
+        "commentIds": [
+          "C004",
+          "C065",
+          "C067",
+          "C075",
+          "C078"
+        ]
+      },
+      {
+        "text": "政府",
+        "value": 29,
+        "docCount": 23,
+        "commentIds": [
+          "C004",
+          "C015",
+          "C033",
+          "C035",
+          "C052"
+        ]
+      },
+      {
+        "text": "很多",
+        "value": 28,
+        "docCount": 24,
+        "commentIds": [
+          "C003",
+          "C007",
+          "C010",
+          "C013",
+          "C038"
+        ]
+      },
+      {
+        "text": "家庭",
+        "value": 27,
+        "docCount": 19,
+        "commentIds": [
+          "C004",
+          "C008",
+          "C021",
+          "C069",
+          "C073"
+        ]
+      },
+      {
+        "text": "輕人",
+        "value": 27,
+        "docCount": 18,
+        "commentIds": [
+          "C004",
+          "C013",
+          "C028",
+          "C073",
+          "C082"
+        ]
+      },
+      {
+        "text": "生育",
+        "value": 24,
+        "docCount": 20,
+        "commentIds": [
+          "C004",
+          "C044",
+          "C073",
+          "C082",
+          "C083"
+        ]
+      },
+      {
+        "text": "科技",
+        "value": 24,
+        "docCount": 9,
+        "commentIds": [
+          "C004",
+          "C045",
+          "C047",
+          "C073",
+          "C082"
+        ]
+      },
+      {
+        "text": "半導體",
+        "value": 23,
+        "docCount": 7,
+        "commentIds": [
+          "C004",
+          "C066",
+          "C073",
+          "C082",
+          "C110"
+        ]
+      },
+      {
+        "text": "未來",
+        "value": 21,
+        "docCount": 19,
+        "commentIds": [
+          "C002",
+          "C014",
+          "C020",
+          "C035",
+          "C047"
+        ]
+      },
+      {
+        "text": "工作",
+        "value": 21,
+        "docCount": 19,
+        "commentIds": [
+          "C014",
+          "C021",
+          "C075",
+          "C078",
+          "C082"
+        ]
+      },
+      {
+        "text": "需要",
+        "value": 21,
+        "docCount": 15,
+        "commentIds": [
+          "C045",
+          "C047",
+          "C076",
+          "C082",
+          "C090"
+        ]
+      },
+      {
+        "text": "資源",
+        "value": 20,
+        "docCount": 12,
+        "commentIds": [
+          "C004",
+          "C073",
+          "C101",
+          "C108",
+          "C110"
+        ]
+      },
+      {
+        "text": "台積",
+        "value": 19,
+        "docCount": 5,
+        "commentIds": [
+          "C004",
+          "C055",
+          "C073",
+          "C295",
+          "C357"
+        ]
+      },
+      {
+        "text": "環境",
+        "value": 19,
+        "docCount": 13,
+        "commentIds": [
+          "C004",
+          "C071",
+          "C073",
+          "C083",
+          "C110"
+        ]
+      },
+      {
+        "text": "資本",
+        "value": 19,
+        "docCount": 8,
+        "commentIds": [
+          "C004",
+          "C069",
+          "C073",
+          "C110",
+          "C197"
+        ]
+      },
+      {
+        "text": "一堆",
+        "value": 17,
+        "docCount": 14,
+        "commentIds": [
+          "C027",
+          "C029",
+          "C043",
+          "C058",
+          "C076"
+        ]
+      },
+      {
+        "text": "不生",
+        "value": 17,
+        "docCount": 14,
+        "commentIds": [
+          "C033",
+          "C067",
+          "C076",
+          "C078",
+          "C096"
+        ]
+      },
+      {
+        "text": "產業",
+        "value": 16,
+        "docCount": 7,
+        "commentIds": [
+          "C004",
+          "C047",
+          "C073",
+          "C082",
+          "C110"
+        ]
+      },
+      {
+        "text": "這種",
+        "value": 16,
+        "docCount": 11,
+        "commentIds": [
+          "C004",
+          "C015",
+          "C046",
+          "C076",
+          "C103"
+        ]
+      },
+      {
+        "text": "國家",
+        "value": 16,
+        "docCount": 14,
+        "commentIds": [
+          "C014",
+          "C023",
+          "C041",
+          "C047",
+          "C065"
+        ]
+      },
+      {
+        "text": "全球",
+        "value": 15,
+        "docCount": 8,
+        "commentIds": [
+          "C004",
+          "C058",
+          "C073",
+          "C096",
+          "C110"
+        ]
+      },
+      {
+        "text": "發展",
+        "value": 15,
+        "docCount": 9,
+        "commentIds": [
+          "C004",
+          "C073",
+          "C078",
+          "C096",
+          "C110"
+        ]
+      },
+      {
+        "text": "品質",
+        "value": 15,
+        "docCount": 13,
+        "commentIds": [
+          "C004",
+          "C110",
+          "C120",
+          "C122",
+          "C132"
+        ]
+      },
+      {
+        "text": "選擇",
+        "value": 15,
+        "docCount": 13,
+        "commentIds": [
+          "C004",
+          "C042",
+          "C067",
+          "C071",
+          "C073"
+        ]
+      },
+      {
+        "text": "這樣",
+        "value": 15,
+        "docCount": 14,
+        "commentIds": [
+          "C021",
+          "C025",
+          "C043",
+          "C058",
+          "C118"
+        ]
+      },
+      {
+        "text": "時間",
+        "value": 15,
+        "docCount": 12,
+        "commentIds": [
+          "C038",
+          "C054",
+          "C062",
+          "C076",
+          "C096"
+        ]
+      },
+      {
+        "text": "父母",
+        "value": 15,
+        "docCount": 11,
+        "commentIds": [
+          "C044",
+          "C122",
+          "C145",
+          "C152",
+          "C173"
+        ]
+      },
+      {
+        "text": "人生",
+        "value": 15,
+        "docCount": 11,
+        "commentIds": [
+          "C058",
+          "C062",
+          "C124",
+          "C126",
+          "C138"
+        ]
+      },
+      {
+        "text": "根本",
+        "value": 14,
+        "docCount": 14,
+        "commentIds": [
+          "C004",
+          "C047",
+          "C067",
+          "C073",
+          "C082"
+        ]
+      },
+      {
+        "text": "那麼",
+        "value": 14,
+        "docCount": 10,
+        "commentIds": [
+          "C045",
+          "C047",
+          "C067",
+          "C132",
+          "C141"
+        ]
+      },
+      {
+        "text": "不想",
+        "value": 14,
+        "docCount": 12,
+        "commentIds": [
+          "C062",
+          "C085",
+          "C184",
+          "C191",
+          "C197"
+        ]
+      },
+      {
+        "text": "想要",
+        "value": 14,
+        "docCount": 12,
+        "commentIds": [
+          "C126",
+          "C129",
+          "C146",
+          "C174",
+          "C179"
+        ]
+      },
+      {
+        "text": "高壓",
+        "value": 13,
+        "docCount": 5,
+        "commentIds": [
+          "C004",
+          "C073",
+          "C110",
+          "C295",
+          "C357"
+        ]
+      },
+      {
+        "text": "健康",
+        "value": 13,
+        "docCount": 9,
+        "commentIds": [
+          "C004",
+          "C112",
+          "C122",
+          "C178",
+          "C222"
+        ]
+      },
+      {
+        "text": "高房價",
+        "value": 13,
+        "docCount": 11,
+        "commentIds": [
+          "C004",
+          "C035",
+          "C067",
+          "C073",
+          "C096"
+        ]
+      },
+      {
+        "text": "想生",
+        "value": 13,
+        "docCount": 10,
+        "commentIds": [
+          "C008",
+          "C055",
+          "C076",
+          "C131",
+          "C138"
+        ]
+      },
+      {
+        "text": "AI",
+        "value": 12,
+        "docCount": 11,
+        "commentIds": [
+          "C003",
+          "C004",
+          "C045",
+          "C047",
+          "C048"
+        ]
+      },
+      {
+        "text": "奴役",
+        "value": 12,
+        "docCount": 4,
+        "commentIds": [
+          "C004",
+          "C073",
+          "C076",
+          "C110"
+        ]
+      },
+      {
+        "text": "土地",
+        "value": 12,
+        "docCount": 7,
+        "commentIds": [
+          "C004",
+          "C073",
+          "C076",
+          "C083",
+          "C110"
+        ]
+      },
+      {
+        "text": "導致",
+        "value": 12,
+        "docCount": 12,
+        "commentIds": [
+          "C004",
+          "C038",
+          "C058",
+          "C069",
+          "C074"
+        ]
+      },
+      {
+        "text": "以前",
+        "value": 12,
+        "docCount": 10,
+        "commentIds": [
+          "C013",
+          "C021",
+          "C038",
+          "C058",
+          "C075"
+        ]
+      },
+      {
+        "text": "女性",
+        "value": 12,
+        "docCount": 11,
+        "commentIds": [
+          "C015",
+          "C073",
+          "C085",
+          "C096",
+          "C110"
+        ]
+      },
+      {
+        "text": "一定",
+        "value": 12,
+        "docCount": 11,
+        "commentIds": [
+          "C035",
+          "C038",
+          "C058",
+          "C065",
+          "C078"
+        ]
+      },
+      {
+        "text": "美國",
+        "value": 12,
+        "docCount": 5,
+        "commentIds": [
+          "C037",
+          "C058",
+          "C096",
+          "C110",
+          "C295"
+        ]
+      },
+      {
+        "text": "物價",
+        "value": 12,
+        "docCount": 9,
+        "commentIds": [
+          "C038",
+          "C055",
+          "C073",
+          "C082",
+          "C095"
+        ]
+      },
+      {
+        "text": "高度",
+        "value": 11,
+        "docCount": 6,
+        "commentIds": [
+          "C004",
+          "C045",
+          "C073",
+          "C082",
+          "C096"
+        ]
+      }
+    ]
+  },
+  "全部__不想生": {
+    "sampleCount": 83,
+    "words": [
+      {
+        "text": "小孩",
+        "value": 33,
+        "docCount": 23,
+        "commentIds": [
+          "C005",
+          "C021",
+          "C025",
+          "C028",
+          "C076"
+        ]
+      },
+      {
+        "text": "生小孩",
+        "value": 20,
+        "docCount": 18,
+        "commentIds": [
+          "C015",
+          "C021",
+          "C034",
+          "C050",
+          "C065"
+        ]
+      },
+      {
+        "text": "少子化",
+        "value": 16,
+        "docCount": 8,
+        "commentIds": [
+          "C005",
+          "C006",
+          "C014",
+          "C015",
+          "C065"
+        ]
+      },
+      {
+        "text": "生活",
+        "value": 12,
+        "docCount": 6,
+        "commentIds": [
+          "C014",
+          "C028",
+          "C076",
+          "C196",
+          "C228"
+        ]
+      },
+      {
+        "text": "孩子",
+        "value": 12,
+        "docCount": 10,
+        "commentIds": [
+          "C076",
+          "C138",
+          "C171",
+          "C180",
+          "C222"
+        ]
+      },
+      {
+        "text": "台灣",
+        "value": 11,
+        "docCount": 7,
+        "commentIds": [
+          "C015",
+          "C085",
+          "C158",
+          "C183",
+          "C205"
+        ]
+      },
+      {
+        "text": "人口",
+        "value": 10,
+        "docCount": 8,
+        "commentIds": [
+          "C006",
+          "C048",
+          "C068",
+          "C076",
+          "C085"
+        ]
+      },
+      {
+        "text": "工作",
+        "value": 10,
+        "docCount": 9,
+        "commentIds": [
+          "C014",
+          "C021",
+          "C075",
+          "C078",
+          "C196"
+        ]
+      },
+      {
+        "text": "這樣",
+        "value": 9,
+        "docCount": 8,
+        "commentIds": [
+          "C021",
+          "C025",
+          "C171",
+          "C179",
+          "C180"
+        ]
+      },
+      {
+        "text": "需要",
+        "value": 9,
+        "docCount": 5,
+        "commentIds": [
+          "C045",
+          "C047",
+          "C076",
+          "C171",
+          "C212"
+        ]
+      },
+      {
+        "text": "未來",
+        "value": 8,
+        "docCount": 6,
+        "commentIds": [
+          "C014",
+          "C035",
+          "C047",
+          "C076",
+          "C301"
+        ]
+      },
+      {
+        "text": "政府",
+        "value": 8,
+        "docCount": 6,
+        "commentIds": [
+          "C015",
+          "C033",
+          "C035",
+          "C245",
+          "C345"
+        ]
+      },
+      {
+        "text": "不想",
+        "value": 8,
+        "docCount": 8,
+        "commentIds": [
+          "C062",
+          "C085",
+          "C184",
+          "C197",
+          "C200"
+        ]
+      },
+      {
+        "text": "教育",
+        "value": 8,
+        "docCount": 7,
+        "commentIds": [
+          "C075",
+          "C076",
+          "C078",
+          "C106",
+          "C171"
+        ]
+      },
+      {
+        "text": "不生",
+        "value": 7,
+        "docCount": 7,
+        "commentIds": [
+          "C033",
+          "C076",
+          "C078",
+          "C256",
+          "C267"
+        ]
+      },
+      {
+        "text": "那麼",
+        "value": 7,
+        "docCount": 4,
+        "commentIds": [
+          "C045",
+          "C047",
+          "C203",
+          "C217"
+        ]
+      },
+      {
+        "text": "產業",
+        "value": 7,
+        "docCount": 2,
+        "commentIds": [
+          "C047",
+          "C357"
+        ]
+      },
+      {
+        "text": "社會",
+        "value": 7,
+        "docCount": 3,
+        "commentIds": [
+          "C047",
+          "C203",
+          "C357"
+        ]
+      },
+      {
+        "text": "問題",
+        "value": 7,
+        "docCount": 3,
+        "commentIds": [
+          "C076",
+          "C093",
+          "C357"
+        ]
+      },
+      {
+        "text": "不婚不生",
+        "value": 7,
+        "docCount": 6,
+        "commentIds": [
+          "C076",
+          "C114",
+          "C165",
+          "C168",
+          "C217"
+        ]
+      },
+      {
+        "text": "女性",
+        "value": 6,
+        "docCount": 5,
+        "commentIds": [
+          "C015",
+          "C085",
+          "C156",
+          "C228",
+          "C357"
+        ]
+      },
+      {
+        "text": "女生",
+        "value": 6,
+        "docCount": 5,
+        "commentIds": [
+          "C021",
+          "C114",
+          "C140",
+          "C158",
+          "C217"
+        ]
+      },
+      {
+        "text": "家庭",
+        "value": 6,
+        "docCount": 4,
+        "commentIds": [
+          "C021",
+          "C171",
+          "C337",
+          "C357"
+        ]
+      },
+      {
+        "text": "輕人",
+        "value": 6,
+        "docCount": 5,
+        "commentIds": [
+          "C028",
+          "C085",
+          "C245",
+          "C325",
+          "C357"
+        ]
+      },
+      {
+        "text": "科技",
+        "value": 6,
+        "docCount": 3,
+        "commentIds": [
+          "C045",
+          "C047",
+          "C357"
+        ]
+      },
+      {
+        "text": "反而",
+        "value": 6,
+        "docCount": 5,
+        "commentIds": [
+          "C054",
+          "C065",
+          "C076",
+          "C085",
+          "C357"
+        ]
+      },
+      {
+        "text": "時間",
+        "value": 6,
+        "docCount": 6,
+        "commentIds": [
+          "C054",
+          "C062",
+          "C076",
+          "C197",
+          "C222"
+        ]
+      },
+      {
+        "text": "人生",
+        "value": 6,
+        "docCount": 5,
+        "commentIds": [
+          "C062",
+          "C126",
+          "C138",
+          "C158",
+          "C217"
+        ]
+      },
+      {
+        "text": "女人",
+        "value": 6,
+        "docCount": 3,
+        "commentIds": [
+          "C075",
+          "C078",
+          "C106"
+        ]
+      },
+      {
+        "text": "快樂",
+        "value": 6,
+        "docCount": 5,
+        "commentIds": [
+          "C076",
+          "C138",
+          "C168",
+          "C217",
+          "C228"
+        ]
+      },
+      {
+        "text": "想生",
+        "value": 6,
+        "docCount": 3,
+        "commentIds": [
+          "C076",
+          "C138",
+          "C245"
+        ]
+      },
+      {
+        "text": "生育",
+        "value": 6,
+        "docCount": 5,
+        "commentIds": [
+          "C106",
+          "C156",
+          "C171",
+          "C215",
+          "C357"
+        ]
+      },
+      {
+        "text": "希望",
+        "value": 6,
+        "docCount": 6,
+        "commentIds": [
+          "C138",
+          "C171",
+          "C179",
+          "C301",
+          "C328"
+        ]
+      },
+      {
+        "text": "不用",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C009",
+          "C033",
+          "C076",
+          "C114"
+        ]
+      },
+      {
+        "text": "這種",
+        "value": 5,
+        "docCount": 3,
+        "commentIds": [
+          "C015",
+          "C076",
+          "C357"
+        ]
+      },
+      {
+        "text": "認識",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C025",
+          "C054",
+          "C114",
+          "C204"
+        ]
+      },
+      {
+        "text": "另一半",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C065",
+          "C159",
+          "C171",
+          "C215"
+        ]
+      },
+      {
+        "text": "生育率",
+        "value": 5,
+        "docCount": 5,
+        "commentIds": [
+          "C065",
+          "C075",
+          "C078",
+          "C345",
+          "C357"
+        ]
+      },
+      {
+        "text": "不到",
+        "value": 5,
+        "docCount": 2,
+        "commentIds": [
+          "C076",
+          "C301"
+        ]
+      },
+      {
+        "text": "一生",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C076",
+          "C168",
+          "C212",
+          "C217"
+        ]
+      },
+      {
+        "text": "結婚",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C085",
+          "C140",
+          "C217",
+          "C245"
+        ]
+      },
+      {
+        "text": "想要",
+        "value": 5,
+        "docCount": 5,
+        "commentIds": [
+          "C126",
+          "C179",
+          "C207",
+          "C213",
+          "C232"
+        ]
+      },
+      {
+        "text": "結構",
+        "value": 5,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "台積",
+        "value": 5,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "國家",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C014",
+          "C047",
+          "C065",
+          "C078"
+        ]
+      },
+      {
+        "text": "政策",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C015",
+          "C158",
+          "C357"
+        ]
+      },
+      {
+        "text": "外勞",
+        "value": 4,
+        "docCount": 2,
+        "commentIds": [
+          "C015",
+          "C076"
+        ]
+      },
+      {
+        "text": "看到",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C015",
+          "C156",
+          "C213"
+        ]
+      },
+      {
+        "text": "養兒",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C034",
+          "C065",
+          "C235"
+        ]
+      },
+      {
+        "text": "一定",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C035",
+          "C065",
+          "C078",
+          "C213"
+        ]
+      },
+      {
+        "text": "根本",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C047",
+          "C093",
+          "C237",
+          "C325"
+        ]
+      },
+      {
+        "text": "不爽",
+        "value": 4,
+        "docCount": 2,
+        "commentIds": [
+          "C076",
+          "C213"
+        ]
+      },
+      {
+        "text": "一堆",
+        "value": 4,
+        "docCount": 2,
+        "commentIds": [
+          "C076",
+          "C093"
+        ]
+      },
+      {
+        "text": "壓力",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C076",
+          "C213",
+          "C357"
+        ]
+      },
+      {
+        "text": "選擇",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C078",
+          "C126",
+          "C357"
+        ]
+      },
+      {
+        "text": "完全",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C126",
+          "C156",
+          "C212",
+          "C222"
+        ]
+      },
+      {
+        "text": "資源",
+        "value": 4,
+        "docCount": 2,
+        "commentIds": [
+          "C171",
+          "C357"
+        ]
+      },
+      {
+        "text": "而已",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C171",
+          "C204",
+          "C233"
+        ]
+      },
+      {
+        "text": "感覺",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C171",
+          "C213",
+          "C301"
+        ]
+      },
+      {
+        "text": "身體",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C200",
+          "C222",
+          "C228"
+        ]
+      }
+    ]
+  },
+  "全部__不敢生": {
+    "sampleCount": 54,
+    "words": [
+      {
+        "text": "小孩",
+        "value": 33,
+        "docCount": 16,
+        "commentIds": [
+          "C055",
+          "C067",
+          "C101",
+          "C122",
+          "C124"
+        ]
+      },
+      {
+        "text": "孩子",
+        "value": 12,
+        "docCount": 9,
+        "commentIds": [
+          "C122",
+          "C128",
+          "C174",
+          "C181",
+          "C191"
+        ]
+      },
+      {
+        "text": "很多",
+        "value": 9,
+        "docCount": 7,
+        "commentIds": [
+          "C007",
+          "C038",
+          "C055",
+          "C115",
+          "C173"
+        ]
+      },
+      {
+        "text": "生小孩",
+        "value": 8,
+        "docCount": 6,
+        "commentIds": [
+          "C071",
+          "C173",
+          "C181",
+          "C209",
+          "C269"
+        ]
+      },
+      {
+        "text": "房價",
+        "value": 7,
+        "docCount": 5,
+        "commentIds": [
+          "C019",
+          "C038",
+          "C055",
+          "C307",
+          "C312"
+        ]
+      },
+      {
+        "text": "生活",
+        "value": 7,
+        "docCount": 6,
+        "commentIds": [
+          "C071",
+          "C122",
+          "C174",
+          "C191",
+          "C218"
+        ]
+      },
+      {
+        "text": "房子",
+        "value": 6,
+        "docCount": 4,
+        "commentIds": [
+          "C008",
+          "C055",
+          "C269",
+          "C284"
+        ]
+      },
+      {
+        "text": "問題",
+        "value": 6,
+        "docCount": 6,
+        "commentIds": [
+          "C038",
+          "C055",
+          "C071",
+          "C194",
+          "C247"
+        ]
+      },
+      {
+        "text": "不敢生",
+        "value": 6,
+        "docCount": 5,
+        "commentIds": [
+          "C042",
+          "C055",
+          "C074",
+          "C115",
+          "C247"
+        ]
+      },
+      {
+        "text": "教育",
+        "value": 6,
+        "docCount": 5,
+        "commentIds": [
+          "C128",
+          "C181",
+          "C194",
+          "C218",
+          "C269"
+        ]
+      },
+      {
+        "text": "一堆",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C029",
+          "C101",
+          "C115",
+          "C269"
+        ]
+      },
+      {
+        "text": "加上",
+        "value": 5,
+        "docCount": 5,
+        "commentIds": [
+          "C036",
+          "C067",
+          "C071",
+          "C105",
+          "C269"
+        ]
+      },
+      {
+        "text": "台灣",
+        "value": 5,
+        "docCount": 3,
+        "commentIds": [
+          "C036",
+          "C115",
+          "C280"
+        ]
+      },
+      {
+        "text": "時間",
+        "value": 5,
+        "docCount": 3,
+        "commentIds": [
+          "C038",
+          "C160",
+          "C277"
+        ]
+      },
+      {
+        "text": "父母",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C122",
+          "C173",
+          "C209",
+          "C275"
+        ]
+      },
+      {
+        "text": "不好",
+        "value": 5,
+        "docCount": 3,
+        "commentIds": [
+          "C122",
+          "C124",
+          "C194"
+        ]
+      },
+      {
+        "text": "想生",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C008",
+          "C055",
+          "C170",
+          "C201"
+        ]
+      },
+      {
+        "text": "就算",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C029",
+          "C124",
+          "C194",
+          "C201"
+        ]
+      },
+      {
+        "text": "開始",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C036",
+          "C154",
+          "C194"
+        ]
+      },
+      {
+        "text": "結婚",
+        "value": 4,
+        "docCount": 2,
+        "commentIds": [
+          "C038",
+          "C269"
+        ]
+      },
+      {
+        "text": "一定",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C038",
+          "C115",
+          "C194"
+        ]
+      },
+      {
+        "text": "選擇",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C042",
+          "C067",
+          "C071"
+        ]
+      },
+      {
+        "text": "政府",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C055",
+          "C269",
+          "C285",
+          "C312"
+        ]
+      },
+      {
+        "text": "還要",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C055",
+          "C128",
+          "C209"
+        ]
+      },
+      {
+        "text": "房貸",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C101",
+          "C269",
+          "C307"
+        ]
+      },
+      {
+        "text": "社會",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C128",
+          "C170",
+          "C194",
+          "C269"
+        ]
+      },
+      {
+        "text": "需要",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C173",
+          "C194",
+          "C209",
+          "C280"
+        ]
+      },
+      {
+        "text": "交通",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C008",
+          "C071",
+          "C115"
+        ]
+      },
+      {
+        "text": "家庭",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C008",
+          "C122",
+          "C124"
+        ]
+      },
+      {
+        "text": "導致",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C038",
+          "C074",
+          "C122"
+        ]
+      },
+      {
+        "text": "越來",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C038",
+          "C055"
+        ]
+      },
+      {
+        "text": "少子化",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C055",
+          "C067",
+          "C260"
+        ]
+      },
+      {
+        "text": "每個",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C055",
+          "C067",
+          "C198"
+        ]
+      },
+      {
+        "text": "希望",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C067",
+          "C115",
+          "C139"
+        ]
+      },
+      {
+        "text": "不生",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C067",
+          "C206"
+        ]
+      },
+      {
+        "text": "生育率",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C067",
+          "C307"
+        ]
+      },
+      {
+        "text": "根本",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C067",
+          "C174",
+          "C181"
+        ]
+      },
+      {
+        "text": "大部分",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C067",
+          "C191",
+          "C275"
+        ]
+      },
+      {
+        "text": "老人",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C067",
+          "C280"
+        ]
+      },
+      {
+        "text": "環境",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C071",
+          "C128",
+          "C191"
+        ]
+      },
+      {
+        "text": "資源",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C101",
+          "C163",
+          "C194"
+        ]
+      },
+      {
+        "text": "不想生",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C115",
+          "C128",
+          "C269"
+        ]
+      },
+      {
+        "text": "品質",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C122",
+          "C174",
+          "C269"
+        ]
+      },
+      {
+        "text": "擔心",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C122",
+          "C128"
+        ]
+      },
+      {
+        "text": "人生",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C124",
+          "C223",
+          "C280"
+        ]
+      },
+      {
+        "text": "或者",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C128",
+          "C177"
+        ]
+      },
+      {
+        "text": "解決",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C160",
+          "C247"
+        ]
+      },
+      {
+        "text": "未來",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C170",
+          "C194",
+          "C206"
+        ]
+      },
+      {
+        "text": "想要",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C174",
+          "C284"
+        ]
+      },
+      {
+        "text": "思考",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C194"
+        ]
+      },
+      {
+        "text": "生育",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C209",
+          "C269"
+        ]
+      },
+      {
+        "text": "條件",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "一棟",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C269",
+          "C284"
+        ]
+      },
+      {
+        "text": "詐騙",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C008",
+          "C115"
+        ]
+      },
+      {
+        "text": "愛生",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C008",
+          "C115"
+        ]
+      },
+      {
+        "text": "所得",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C008",
+          "C269"
+        ]
+      },
+      {
+        "text": "過得",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C008",
+          "C164"
+        ]
+      },
+      {
+        "text": "尤其",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C012",
+          "C128"
+        ]
+      },
+      {
+        "text": "承諾",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C029"
+        ]
+      },
+      {
+        "text": "做到",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C029"
+        ]
+      }
+    ]
+  },
+  "全部__兩者並陳": {
+    "sampleCount": 11,
+    "words": [
+      {
+        "text": "小孩",
+        "value": 7,
+        "docCount": 4,
+        "commentIds": [
+          "C132",
+          "C153",
+          "C291",
+          "C329"
+        ]
+      },
+      {
+        "text": "輕人",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C013",
+          "C132",
+          "C291",
+          "C319"
+        ]
+      },
+      {
+        "text": "生小孩",
+        "value": 5,
+        "docCount": 3,
+        "commentIds": [
+          "C132",
+          "C291",
+          "C329"
+        ]
+      },
+      {
+        "text": "兩歲",
+        "value": 4,
+        "docCount": 1,
+        "commentIds": [
+          "C153"
+        ]
+      },
+      {
+        "text": "台灣",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C291",
+          "C327",
+          "C355"
+        ]
+      },
+      {
+        "text": "任何",
+        "value": 4,
+        "docCount": 2,
+        "commentIds": [
+          "C291",
+          "C355"
+        ]
+      },
+      {
+        "text": "房價",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C315",
+          "C319",
+          "C329",
+          "C331"
+        ]
+      },
+      {
+        "text": "生活",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C132",
+          "C319",
+          "C329"
+        ]
+      },
+      {
+        "text": "那麼",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C132",
+          "C315"
+        ]
+      },
+      {
+        "text": "政府",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C291",
+          "C355"
+        ]
+      },
+      {
+        "text": "執政",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C329",
+          "C355"
+        ]
+      },
+      {
+        "text": "以前",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C013",
+          "C153"
+        ]
+      },
+      {
+        "text": "先生",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "幼兒園",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C131",
+          "C153"
+        ]
+      },
+      {
+        "text": "每天",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C131",
+          "C132"
+        ]
+      },
+      {
+        "text": "回家",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C131",
+          "C132"
+        ]
+      },
+      {
+        "text": "一路",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C131",
+          "C355"
+        ]
+      },
+      {
+        "text": "孩子",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "不夠",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C132"
+        ]
+      },
+      {
+        "text": "物價",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C132",
+          "C315"
+        ]
+      },
+      {
+        "text": "時間",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C132"
+        ]
+      },
+      {
+        "text": "品質",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C132",
+          "C329"
+        ]
+      },
+      {
+        "text": "光是",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C153",
+          "C331"
+        ]
+      },
+      {
+        "text": "三歲",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C153"
+        ]
+      },
+      {
+        "text": "這種",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "社會",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C291",
+          "C329"
+        ]
+      },
+      {
+        "text": "出生",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "地方",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C291",
+          "C331"
+        ]
+      },
+      {
+        "text": "國家",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "看不到",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C291",
+          "C329"
+        ]
+      },
+      {
+        "text": "垃圾",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C291",
+          "C329"
+        ]
+      },
+      {
+        "text": "不想",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C329"
+        ]
+      },
+      {
+        "text": "進黨",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C329",
+          "C355"
+        ]
+      },
+      {
+        "text": "完全",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C331",
+          "C355"
+        ]
+      },
+      {
+        "text": "少子化",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C355"
+        ]
+      },
+      {
+        "text": "選民",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C355"
+        ]
+      },
+      {
+        "text": "甚麼樣",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C355"
+        ]
+      },
+      {
+        "text": "娛樂性",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C013"
+        ]
+      },
+      {
+        "text": "質多",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C013"
+        ]
+      },
+      {
+        "text": "享受",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C013"
+        ]
+      },
+      {
+        "text": "通膨",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C013"
+        ]
+      },
+      {
+        "text": "太誇張",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C013"
+        ]
+      },
+      {
+        "text": "很多",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C013"
+        ]
+      },
+      {
+        "text": "最大",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "理由",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "工時",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "太長",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "從古",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "至今",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "這樣",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "剛好",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "離家近",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "評價",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "不錯",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "準時",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "下班",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "狂飆",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "學校",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "門口",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "我兒",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      }
+    ]
+  },
+  "YouTube__全部": {
+    "sampleCount": 61,
+    "words": [
+      {
+        "text": "台灣",
+        "value": 38,
+        "docCount": 12,
+        "commentIds": [
+          "C280",
+          "C291",
+          "C295",
+          "C297",
+          "C299"
+        ]
+      },
+      {
+        "text": "小孩",
+        "value": 28,
+        "docCount": 13,
+        "commentIds": [
+          "C245",
+          "C247",
+          "C254",
+          "C266",
+          "C267"
+        ]
+      },
+      {
+        "text": "少子化",
+        "value": 21,
+        "docCount": 12,
+        "commentIds": [
+          "C260",
+          "C266",
+          "C294",
+          "C295",
+          "C297"
+        ]
+      },
+      {
+        "text": "政府",
+        "value": 13,
+        "docCount": 10,
+        "commentIds": [
+          "C245",
+          "C269",
+          "C285",
+          "C291",
+          "C302"
+        ]
+      },
+      {
+        "text": "生育率",
+        "value": 13,
+        "docCount": 12,
+        "commentIds": [
+          "C261",
+          "C286",
+          "C293",
+          "C295",
+          "C307"
+        ]
+      },
+      {
+        "text": "生活",
+        "value": 12,
+        "docCount": 7,
+        "commentIds": [
+          "C269",
+          "C278",
+          "C296",
+          "C319",
+          "C329"
+        ]
+      },
+      {
+        "text": "房價",
+        "value": 12,
+        "docCount": 10,
+        "commentIds": [
+          "C286",
+          "C295",
+          "C307",
+          "C312",
+          "C315"
+        ]
+      },
+      {
+        "text": "毒物",
+        "value": 12,
+        "docCount": 1,
+        "commentIds": [
+          "C295"
+        ]
+      },
+      {
+        "text": "孩子",
+        "value": 11,
+        "docCount": 10,
+        "commentIds": [
+          "C256",
+          "C267",
+          "C275",
+          "C280",
+          "C295"
+        ]
+      },
+      {
+        "text": "台積",
+        "value": 11,
+        "docCount": 2,
+        "commentIds": [
+          "C295",
+          "C357"
+        ]
+      },
+      {
+        "text": "輕人",
+        "value": 10,
+        "docCount": 7,
+        "commentIds": [
+          "C245",
+          "C291",
+          "C295",
+          "C296",
+          "C319"
+        ]
+      },
+      {
+        "text": "生小孩",
+        "value": 10,
+        "docCount": 6,
+        "commentIds": [
+          "C269",
+          "C277",
+          "C291",
+          "C296",
+          "C304"
+        ]
+      },
+      {
+        "text": "家庭",
+        "value": 9,
+        "docCount": 5,
+        "commentIds": [
+          "C254",
+          "C261",
+          "C295",
+          "C337",
+          "C357"
+        ]
+      },
+      {
+        "text": "生育",
+        "value": 9,
+        "docCount": 6,
+        "commentIds": [
+          "C269",
+          "C278",
+          "C295",
+          "C331",
+          "C334"
+        ]
+      },
+      {
+        "text": "社會",
+        "value": 9,
+        "docCount": 5,
+        "commentIds": [
+          "C269",
+          "C291",
+          "C329",
+          "C357",
+          "C359"
+        ]
+      },
+      {
+        "text": "半導體",
+        "value": 9,
+        "docCount": 2,
+        "commentIds": [
+          "C295",
+          "C357"
+        ]
+      },
+      {
+        "text": "問題",
+        "value": 8,
+        "docCount": 6,
+        "commentIds": [
+          "C247",
+          "C278",
+          "C294",
+          "C302",
+          "C312"
+        ]
+      },
+      {
+        "text": "人口",
+        "value": 8,
+        "docCount": 5,
+        "commentIds": [
+          "C278",
+          "C294",
+          "C353",
+          "C354",
+          "C357"
+        ]
+      },
+      {
+        "text": "美國",
+        "value": 8,
+        "docCount": 1,
+        "commentIds": [
+          "C295"
+        ]
+      },
+      {
+        "text": "父母",
+        "value": 7,
+        "docCount": 4,
+        "commentIds": [
+          "C245",
+          "C261",
+          "C275",
+          "C297"
+        ]
+      },
+      {
+        "text": "工作",
+        "value": 7,
+        "docCount": 6,
+        "commentIds": [
+          "C245",
+          "C284",
+          "C295",
+          "C339",
+          "C356"
+        ]
+      },
+      {
+        "text": "房子",
+        "value": 7,
+        "docCount": 5,
+        "commentIds": [
+          "C261",
+          "C269",
+          "C278",
+          "C284",
+          "C325"
+        ]
+      },
+      {
+        "text": "品質",
+        "value": 7,
+        "docCount": 6,
+        "commentIds": [
+          "C269",
+          "C278",
+          "C295",
+          "C329",
+          "C357"
+        ]
+      },
+      {
+        "text": "第一",
+        "value": 7,
+        "docCount": 4,
+        "commentIds": [
+          "C278",
+          "C295",
+          "C296",
+          "C336"
+        ]
+      },
+      {
+        "text": "文化",
+        "value": 7,
+        "docCount": 3,
+        "commentIds": [
+          "C294",
+          "C295",
+          "C357"
+        ]
+      },
+      {
+        "text": "產業",
+        "value": 7,
+        "docCount": 2,
+        "commentIds": [
+          "C295",
+          "C357"
+        ]
+      },
+      {
+        "text": "教育",
+        "value": 6,
+        "docCount": 6,
+        "commentIds": [
+          "C266",
+          "C269",
+          "C297",
+          "C328",
+          "C339"
+        ]
+      },
+      {
+        "text": "資源",
+        "value": 6,
+        "docCount": 3,
+        "commentIds": [
+          "C278",
+          "C295",
+          "C357"
+        ]
+      },
+      {
+        "text": "這種",
+        "value": 6,
+        "docCount": 3,
+        "commentIds": [
+          "C291",
+          "C295",
+          "C357"
+        ]
+      },
+      {
+        "text": "結構",
+        "value": 6,
+        "docCount": 2,
+        "commentIds": [
+          "C295",
+          "C357"
+        ]
+      },
+      {
+        "text": "科技",
+        "value": 6,
+        "docCount": 3,
+        "commentIds": [
+          "C295",
+          "C357",
+          "C359"
+        ]
+      },
+      {
+        "text": "人民",
+        "value": 6,
+        "docCount": 4,
+        "commentIds": [
+          "C295",
+          "C301",
+          "C316",
+          "C357"
+        ]
+      },
+      {
+        "text": "能力",
+        "value": 5,
+        "docCount": 3,
+        "commentIds": [
+          "C254",
+          "C278",
+          "C359"
+        ]
+      },
+      {
+        "text": "高房價",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C261",
+          "C294",
+          "C299",
+          "C333"
+        ]
+      },
+      {
+        "text": "條件",
+        "value": 5,
+        "docCount": 2,
+        "commentIds": [
+          "C269",
+          "C357"
+        ]
+      },
+      {
+        "text": "地球",
+        "value": 5,
+        "docCount": 2,
+        "commentIds": [
+          "C278",
+          "C304"
+        ]
+      },
+      {
+        "text": "全球",
+        "value": 5,
+        "docCount": 3,
+        "commentIds": [
+          "C278",
+          "C295",
+          "C357"
+        ]
+      },
+      {
+        "text": "國家",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C291",
+          "C295",
+          "C316",
+          "C360"
+        ]
+      },
+      {
+        "text": "未來",
+        "value": 5,
+        "docCount": 5,
+        "commentIds": [
+          "C291",
+          "C295",
+          "C301",
+          "C339",
+          "C353"
+        ]
+      },
+      {
+        "text": "世界",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C294",
+          "C295",
+          "C336",
+          "C353"
+        ]
+      },
+      {
+        "text": "健康",
+        "value": 5,
+        "docCount": 3,
+        "commentIds": [
+          "C295",
+          "C339",
+          "C357"
+        ]
+      },
+      {
+        "text": "台積電",
+        "value": 5,
+        "docCount": 2,
+        "commentIds": [
+          "C295",
+          "C357"
+        ]
+      },
+      {
+        "text": "生產",
+        "value": 5,
+        "docCount": 1,
+        "commentIds": [
+          "C295"
+        ]
+      },
+      {
+        "text": "執政",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C297",
+          "C301",
+          "C329",
+          "C355"
+        ]
+      },
+      {
+        "text": "制度",
+        "value": 4,
+        "docCount": 2,
+        "commentIds": [
+          "C242",
+          "C357"
+        ]
+      },
+      {
+        "text": "不敢生",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C245",
+          "C247",
+          "C357"
+        ]
+      },
+      {
+        "text": "結婚",
+        "value": 4,
+        "docCount": 2,
+        "commentIds": [
+          "C245",
+          "C269"
+        ]
+      },
+      {
+        "text": "照顧",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C245",
+          "C247",
+          "C295",
+          "C339"
+        ]
+      },
+      {
+        "text": "解決",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C247",
+          "C302",
+          "C331"
+        ]
+      },
+      {
+        "text": "不生",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C256",
+          "C267",
+          "C321",
+          "C357"
+        ]
+      },
+      {
+        "text": "無法",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C260",
+          "C296",
+          "C357"
+        ]
+      },
+      {
+        "text": "出生",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C261",
+          "C269",
+          "C291"
+        ]
+      },
+      {
+        "text": "真正",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C266",
+          "C295",
+          "C357"
+        ]
+      },
+      {
+        "text": "養育",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C266",
+          "C269",
+          "C357"
+        ]
+      },
+      {
+        "text": "一堆",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C269",
+          "C339",
+          "C341"
+        ]
+      },
+      {
+        "text": "基本",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C269",
+          "C278",
+          "C330"
+        ]
+      },
+      {
+        "text": "時間",
+        "value": 4,
+        "docCount": 2,
+        "commentIds": [
+          "C277",
+          "C357"
+        ]
+      },
+      {
+        "text": "繼續",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C286",
+          "C295",
+          "C329"
+        ]
+      },
+      {
+        "text": "地方",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C291",
+          "C316",
+          "C325",
+          "C331"
+        ]
+      },
+      {
+        "text": "任何",
+        "value": 4,
+        "docCount": 2,
+        "commentIds": [
+          "C291",
+          "C355"
+        ]
+      }
+    ]
+  },
+  "YouTube__不想生": {
+    "sampleCount": 15,
+    "words": [
+      {
+        "text": "台灣",
+        "value": 6,
+        "docCount": 2,
+        "commentIds": [
+          "C353",
+          "C357"
+        ]
+      },
+      {
+        "text": "產業",
+        "value": 6,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "小孩",
+        "value": 5,
+        "docCount": 3,
+        "commentIds": [
+          "C245",
+          "C267",
+          "C328"
+        ]
+      },
+      {
+        "text": "政府",
+        "value": 5,
+        "docCount": 3,
+        "commentIds": [
+          "C245",
+          "C345",
+          "C357"
+        ]
+      },
+      {
+        "text": "孩子",
+        "value": 5,
+        "docCount": 5,
+        "commentIds": [
+          "C256",
+          "C267",
+          "C321",
+          "C340",
+          "C353"
+        ]
+      },
+      {
+        "text": "結構",
+        "value": 5,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "台積",
+        "value": 5,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "生活",
+        "value": 5,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "社會",
+        "value": 5,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "輕人",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C245",
+          "C325",
+          "C357"
+        ]
+      },
+      {
+        "text": "不生",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C256",
+          "C267",
+          "C321",
+          "C357"
+        ]
+      },
+      {
+        "text": "人民",
+        "value": 4,
+        "docCount": 2,
+        "commentIds": [
+          "C301",
+          "C357"
+        ]
+      },
+      {
+        "text": "少子化",
+        "value": 4,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "科技",
+        "value": 4,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "不敢生",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C245",
+          "C357"
+        ]
+      },
+      {
+        "text": "希望",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C301",
+          "C328",
+          "C357"
+        ]
+      },
+      {
+        "text": "家庭",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C337",
+          "C357"
+        ]
+      },
+      {
+        "text": "牽掛",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C337"
+        ]
+      },
+      {
+        "text": "神山",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "這種",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "半導體",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "文化",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "制度",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "不想生",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C245",
+          "C357"
+        ]
+      },
+      {
+        "text": "父母",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C245"
+        ]
+      },
+      {
+        "text": "自然",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C245",
+          "C357"
+        ]
+      },
+      {
+        "text": "想生",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C245"
+        ]
+      },
+      {
+        "text": "工作",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C245",
+          "C357"
+        ]
+      },
+      {
+        "text": "不過",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C267",
+          "C357"
+        ]
+      },
+      {
+        "text": "只會",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C301",
+          "C337"
+        ]
+      },
+      {
+        "text": "未來",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C301",
+          "C353"
+        ]
+      },
+      {
+        "text": "教育",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C328",
+          "C340"
+        ]
+      },
+      {
+        "text": "生育率",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C345",
+          "C357"
+        ]
+      },
+      {
+        "text": "世界",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C353"
+        ]
+      },
+      {
+        "text": "人口",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C353",
+          "C357"
+        ]
+      },
+      {
+        "text": "少子",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C353"
+        ]
+      },
+      {
+        "text": "台積電",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "惡化",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "真正",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "晶圓",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "神話",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "掏空",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "條件",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "護國",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "能源",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "單一",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "資源",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "壓力",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "用水",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "帶動",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "房價",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "成家",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "品質",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "環境",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "生育",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "工時",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "高壓",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "健康",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "個人選擇",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      },
+      {
+        "text": "代工",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C357"
+        ]
+      }
+    ]
+  },
+  "YouTube__不敢生": {
+    "sampleCount": 10,
+    "words": [
+      {
+        "text": "小孩",
+        "value": 7,
+        "docCount": 4,
+        "commentIds": [
+          "C247",
+          "C269",
+          "C275",
+          "C284"
+        ]
+      },
+      {
+        "text": "房子",
+        "value": 4,
+        "docCount": 2,
+        "commentIds": [
+          "C269",
+          "C284"
+        ]
+      },
+      {
+        "text": "生小孩",
+        "value": 4,
+        "docCount": 2,
+        "commentIds": [
+          "C269",
+          "C277"
+        ]
+      },
+      {
+        "text": "結婚",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "房貸",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C269",
+          "C307"
+        ]
+      },
+      {
+        "text": "條件",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "一棟",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C269",
+          "C284"
+        ]
+      },
+      {
+        "text": "政府",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C269",
+          "C285",
+          "C312"
+        ]
+      },
+      {
+        "text": "孩子",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C275",
+          "C280"
+        ]
+      },
+      {
+        "text": "時間",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C277"
+        ]
+      },
+      {
+        "text": "房價",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C307",
+          "C312"
+        ]
+      },
+      {
+        "text": "解決",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C247"
+        ]
+      },
+      {
+        "text": "問題",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C247",
+          "C312"
+        ]
+      },
+      {
+        "text": "一堆",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "養育",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "門檻",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "生育",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "基本",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "萬至",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "萬元",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "台灣",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C280"
+        ]
+      },
+      {
+        "text": "老人",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C280"
+        ]
+      },
+      {
+        "text": "甚麼",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C247"
+        ]
+      },
+      {
+        "text": "不敢生",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C247"
+        ]
+      },
+      {
+        "text": "是不是",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C247"
+        ]
+      },
+      {
+        "text": "百分之",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C247"
+        ]
+      },
+      {
+        "text": "沒時間",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C247"
+        ]
+      },
+      {
+        "text": "請人",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C247"
+        ]
+      },
+      {
+        "text": "照顧",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C247"
+        ]
+      },
+      {
+        "text": "吊車",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C247"
+        ]
+      },
+      {
+        "text": "大王",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C247"
+        ]
+      },
+      {
+        "text": "四個",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C247"
+        ]
+      },
+      {
+        "text": "老婆",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C247"
+        ]
+      },
+      {
+        "text": "十幾個",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C247"
+        ]
+      },
+      {
+        "text": "員工",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C247"
+        ]
+      },
+      {
+        "text": "辦事",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C247"
+        ]
+      },
+      {
+        "text": "少子化",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C260"
+        ]
+      },
+      {
+        "text": "重點",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C260"
+        ]
+      },
+      {
+        "text": "正經濟",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C260"
+        ]
+      },
+      {
+        "text": "收入",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C260"
+        ]
+      },
+      {
+        "text": "完全",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C260"
+        ]
+      },
+      {
+        "text": "無法",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C260"
+        ]
+      },
+      {
+        "text": "支持",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C260"
+        ]
+      },
+      {
+        "text": "現年",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C260"
+        ]
+      },
+      {
+        "text": "壯年",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C260"
+        ]
+      },
+      {
+        "text": "講個",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "炒房",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "絕子",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "絕孫",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "活該",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "不想生",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "抱歉",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "就爛",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "生不起",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "養不起",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "會變",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "超可憐",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "超累",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "那幹",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      },
+      {
+        "text": "麻生",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C269"
+        ]
+      }
+    ]
+  },
+  "YouTube__兩者並陳": {
+    "sampleCount": 7,
+    "words": [
+      {
+        "text": "小孩",
+        "value": 5,
+        "docCount": 2,
+        "commentIds": [
+          "C291",
+          "C329"
+        ]
+      },
+      {
+        "text": "台灣",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C291",
+          "C327",
+          "C355"
+        ]
+      },
+      {
+        "text": "生小孩",
+        "value": 4,
+        "docCount": 2,
+        "commentIds": [
+          "C291",
+          "C329"
+        ]
+      },
+      {
+        "text": "任何",
+        "value": 4,
+        "docCount": 2,
+        "commentIds": [
+          "C291",
+          "C355"
+        ]
+      },
+      {
+        "text": "房價",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C315",
+          "C319",
+          "C329",
+          "C331"
+        ]
+      },
+      {
+        "text": "政府",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C291",
+          "C355"
+        ]
+      },
+      {
+        "text": "輕人",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C291",
+          "C319"
+        ]
+      },
+      {
+        "text": "執政",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C329",
+          "C355"
+        ]
+      },
+      {
+        "text": "這種",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "社會",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C291",
+          "C329"
+        ]
+      },
+      {
+        "text": "出生",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "地方",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C291",
+          "C331"
+        ]
+      },
+      {
+        "text": "國家",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "看不到",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C291",
+          "C329"
+        ]
+      },
+      {
+        "text": "垃圾",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C291",
+          "C329"
+        ]
+      },
+      {
+        "text": "生活",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C319",
+          "C329"
+        ]
+      },
+      {
+        "text": "不想",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C329"
+        ]
+      },
+      {
+        "text": "進黨",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C329",
+          "C355"
+        ]
+      },
+      {
+        "text": "完全",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C331",
+          "C355"
+        ]
+      },
+      {
+        "text": "少子化",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C355"
+        ]
+      },
+      {
+        "text": "選民",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C355"
+        ]
+      },
+      {
+        "text": "甚麼樣",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C355"
+        ]
+      },
+      {
+        "text": "會有",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "下場",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "找來",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "怪得",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "別人",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "無能",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "加上",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "病態",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "腦袋",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "移民",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "再生",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "否則",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "免談",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "不到",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "幹麻",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "人力",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "坦白",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "說關",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "屁事",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "未來",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "生出",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "受罪",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "那句",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "鬼島",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C291"
+        ]
+      },
+      {
+        "text": "笑死人",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C315"
+        ]
+      },
+      {
+        "text": "物價",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C315"
+        ]
+      },
+      {
+        "text": "那麼",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C315"
+        ]
+      },
+      {
+        "text": "活不下去",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C315"
+        ]
+      },
+      {
+        "text": "勞工",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C319"
+        ]
+      },
+      {
+        "text": "變相",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C319"
+        ]
+      },
+      {
+        "text": "成本",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C319"
+        ]
+      },
+      {
+        "text": "貶到",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C319"
+        ]
+      },
+      {
+        "text": "活部",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C319"
+        ]
+      },
+      {
+        "text": "下去",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C319"
+        ]
+      },
+      {
+        "text": "炒房",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C327"
+        ]
+      },
+      {
+        "text": "絕子",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C327"
+        ]
+      },
+      {
+        "text": "絕孫",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C327"
+        ]
+      },
+      {
+        "text": "企業",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C329"
+        ]
+      }
+    ]
+  },
+  "Threads__全部": {
+    "sampleCount": 98,
+    "words": [
+      {
+        "text": "小孩",
+        "value": 58,
+        "docCount": 34,
+        "commentIds": [
+          "C122",
+          "C123",
+          "C124",
+          "C126",
+          "C129"
+        ]
+      },
+      {
+        "text": "孩子",
+        "value": 28,
+        "docCount": 19,
+        "commentIds": [
+          "C122",
+          "C125",
+          "C128",
+          "C131",
+          "C138"
+        ]
+      },
+      {
+        "text": "生小孩",
+        "value": 20,
+        "docCount": 18,
+        "commentIds": [
+          "C123",
+          "C129",
+          "C132",
+          "C140",
+          "C156"
+        ]
+      },
+      {
+        "text": "想要",
+        "value": 13,
+        "docCount": 11,
+        "commentIds": [
+          "C126",
+          "C129",
+          "C146",
+          "C174",
+          "C179"
+        ]
+      },
+      {
+        "text": "很多",
+        "value": 13,
+        "docCount": 11,
+        "commentIds": [
+          "C145",
+          "C152",
+          "C173",
+          "C178",
+          "C180"
+        ]
+      },
+      {
+        "text": "人生",
+        "value": 10,
+        "docCount": 8,
+        "commentIds": [
+          "C124",
+          "C126",
+          "C138",
+          "C158",
+          "C176"
+        ]
+      },
+      {
+        "text": "教育",
+        "value": 10,
+        "docCount": 8,
+        "commentIds": [
+          "C128",
+          "C134",
+          "C171",
+          "C181",
+          "C188"
+        ]
+      },
+      {
+        "text": "問題",
+        "value": 10,
+        "docCount": 6,
+        "commentIds": [
+          "C129",
+          "C152",
+          "C178",
+          "C194",
+          "C236"
+        ]
+      },
+      {
+        "text": "不想",
+        "value": 10,
+        "docCount": 9,
+        "commentIds": [
+          "C184",
+          "C191",
+          "C197",
+          "C200",
+          "C204"
+        ]
+      },
+      {
+        "text": "生活",
+        "value": 9,
+        "docCount": 8,
+        "commentIds": [
+          "C122",
+          "C132",
+          "C152",
+          "C174",
+          "C191"
+        ]
+      },
+      {
+        "text": "工作",
+        "value": 9,
+        "docCount": 8,
+        "commentIds": [
+          "C132",
+          "C148",
+          "C152",
+          "C194",
+          "C196"
+        ]
+      },
+      {
+        "text": "不好",
+        "value": 8,
+        "docCount": 6,
+        "commentIds": [
+          "C122",
+          "C124",
+          "C162",
+          "C194",
+          "C225"
+        ]
+      },
+      {
+        "text": "家庭",
+        "value": 7,
+        "docCount": 6,
+        "commentIds": [
+          "C122",
+          "C124",
+          "C145",
+          "C152",
+          "C171"
+        ]
+      },
+      {
+        "text": "父母",
+        "value": 7,
+        "docCount": 6,
+        "commentIds": [
+          "C122",
+          "C145",
+          "C152",
+          "C173",
+          "C209"
+        ]
+      },
+      {
+        "text": "擔心",
+        "value": 7,
+        "docCount": 5,
+        "commentIds": [
+          "C122",
+          "C128",
+          "C132",
+          "C134",
+          "C152"
+        ]
+      },
+      {
+        "text": "而已",
+        "value": 7,
+        "docCount": 6,
+        "commentIds": [
+          "C124",
+          "C152",
+          "C171",
+          "C204",
+          "C209"
+        ]
+      },
+      {
+        "text": "這樣",
+        "value": 7,
+        "docCount": 7,
+        "commentIds": [
+          "C131",
+          "C171",
+          "C179",
+          "C180",
+          "C191"
+        ]
+      },
+      {
+        "text": "那麼",
+        "value": 7,
+        "docCount": 5,
+        "commentIds": [
+          "C132",
+          "C141",
+          "C203",
+          "C217",
+          "C224"
+        ]
+      },
+      {
+        "text": "考慮",
+        "value": 7,
+        "docCount": 5,
+        "commentIds": [
+          "C132",
+          "C188",
+          "C194",
+          "C222",
+          "C236"
+        ]
+      },
+      {
+        "text": "女生",
+        "value": 7,
+        "docCount": 7,
+        "commentIds": [
+          "C140",
+          "C158",
+          "C189",
+          "C199",
+          "C201"
+        ]
+      },
+      {
+        "text": "需要",
+        "value": 7,
+        "docCount": 6,
+        "commentIds": [
+          "C145",
+          "C171",
+          "C173",
+          "C194",
+          "C209"
+        ]
+      },
+      {
+        "text": "感覺",
+        "value": 7,
+        "docCount": 5,
+        "commentIds": [
+          "C171",
+          "C182",
+          "C191",
+          "C202",
+          "C213"
+        ]
+      },
+      {
+        "text": "至少",
+        "value": 6,
+        "docCount": 6,
+        "commentIds": [
+          "C123",
+          "C132",
+          "C171",
+          "C194",
+          "C230"
+        ]
+      },
+      {
+        "text": "看到",
+        "value": 6,
+        "docCount": 5,
+        "commentIds": [
+          "C123",
+          "C152",
+          "C156",
+          "C189",
+          "C213"
+        ]
+      },
+      {
+        "text": "快樂",
+        "value": 6,
+        "docCount": 5,
+        "commentIds": [
+          "C124",
+          "C138",
+          "C168",
+          "C217",
+          "C228"
+        ]
+      },
+      {
+        "text": "環境",
+        "value": 6,
+        "docCount": 6,
+        "commentIds": [
+          "C125",
+          "C128",
+          "C134",
+          "C152",
+          "C188"
+        ]
+      },
+      {
+        "text": "還要",
+        "value": 6,
+        "docCount": 5,
+        "commentIds": [
+          "C128",
+          "C153",
+          "C209",
+          "C228",
+          "C236"
+        ]
+      },
+      {
+        "text": "社會",
+        "value": 6,
+        "docCount": 6,
+        "commentIds": [
+          "C128",
+          "C152",
+          "C170",
+          "C188",
+          "C194"
+        ]
+      },
+      {
+        "text": "遇到",
+        "value": 6,
+        "docCount": 5,
+        "commentIds": [
+          "C128",
+          "C201",
+          "C217",
+          "C234",
+          "C236"
+        ]
+      },
+      {
+        "text": "身上",
+        "value": 6,
+        "docCount": 6,
+        "commentIds": [
+          "C129",
+          "C145",
+          "C156",
+          "C181",
+          "C231"
+        ]
+      },
+      {
+        "text": "不夠",
+        "value": 6,
+        "docCount": 5,
+        "commentIds": [
+          "C132",
+          "C135",
+          "C148",
+          "C165",
+          "C171"
+        ]
+      },
+      {
+        "text": "時間",
+        "value": 6,
+        "docCount": 5,
+        "commentIds": [
+          "C132",
+          "C148",
+          "C160",
+          "C197",
+          "C222"
+        ]
+      },
+      {
+        "text": "未來",
+        "value": 6,
+        "docCount": 6,
+        "commentIds": [
+          "C134",
+          "C170",
+          "C176",
+          "C189",
+          "C194"
+        ]
+      },
+      {
+        "text": "台灣",
+        "value": 6,
+        "docCount": 6,
+        "commentIds": [
+          "C134",
+          "C152",
+          "C158",
+          "C183",
+          "C205"
+        ]
+      },
+      {
+        "text": "健康",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C122",
+          "C178",
+          "C222",
+          "C236"
+        ]
+      },
+      {
+        "text": "完全",
+        "value": 5,
+        "docCount": 5,
+        "commentIds": [
+          "C124",
+          "C126",
+          "C156",
+          "C212",
+          "C222"
+        ]
+      },
+      {
+        "text": "一生",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C124",
+          "C168",
+          "C212",
+          "C217"
+        ]
+      },
+      {
+        "text": "就算",
+        "value": 5,
+        "docCount": 5,
+        "commentIds": [
+          "C124",
+          "C194",
+          "C201",
+          "C231",
+          "C240"
+        ]
+      },
+      {
+        "text": "男人",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C125",
+          "C202",
+          "C203",
+          "C236"
+        ]
+      },
+      {
+        "text": "發現",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C130",
+          "C152",
+          "C159",
+          "C178"
+        ]
+      },
+      {
+        "text": "想生",
+        "value": 5,
+        "docCount": 5,
+        "commentIds": [
+          "C131",
+          "C138",
+          "C144",
+          "C170",
+          "C201"
+        ]
+      },
+      {
+        "text": "另一半",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C146",
+          "C159",
+          "C171",
+          "C215"
+        ]
+      },
+      {
+        "text": "上班",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C152",
+          "C196",
+          "C227",
+          "C236"
+        ]
+      },
+      {
+        "text": "資源",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C152",
+          "C163",
+          "C171",
+          "C194"
+        ]
+      },
+      {
+        "text": "生育",
+        "value": 5,
+        "docCount": 5,
+        "commentIds": [
+          "C156",
+          "C171",
+          "C188",
+          "C209",
+          "C215"
+        ]
+      },
+      {
+        "text": "一些",
+        "value": 5,
+        "docCount": 5,
+        "commentIds": [
+          "C158",
+          "C171",
+          "C183",
+          "C194",
+          "C236"
+        ]
+      },
+      {
+        "text": "身體",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C188",
+          "C200",
+          "C222",
+          "C228"
+        ]
+      },
+      {
+        "text": "是否",
+        "value": 5,
+        "docCount": 1,
+        "commentIds": [
+          "C236"
+        ]
+      },
+      {
+        "text": "幼兒園",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C122",
+          "C131",
+          "C153",
+          "C236"
+        ]
+      },
+      {
+        "text": "品質",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C122",
+          "C132",
+          "C174",
+          "C228"
+        ]
+      },
+      {
+        "text": "影響",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C122",
+          "C152",
+          "C188",
+          "C228"
+        ]
+      },
+      {
+        "text": "事情",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C122",
+          "C152",
+          "C224",
+          "C240"
+        ]
+      },
+      {
+        "text": "夫妻",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C123",
+          "C212",
+          "C240"
+        ]
+      },
+      {
+        "text": "我會",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C124",
+          "C138",
+          "C174",
+          "C179"
+        ]
+      },
+      {
+        "text": "媽媽",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C125",
+          "C217",
+          "C234"
+        ]
+      },
+      {
+        "text": "即使",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C125",
+          "C146",
+          "C188",
+          "C234"
+        ]
+      },
+      {
+        "text": "容易",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C128",
+          "C134",
+          "C194",
+          "C236"
+        ]
+      },
+      {
+        "text": "這個",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C128",
+          "C134",
+          "C153",
+          "C178"
+        ]
+      },
+      {
+        "text": "不想生",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C128",
+          "C183",
+          "C188",
+          "C189"
+        ]
+      },
+      {
+        "text": "只能",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C129",
+          "C152",
+          "C153"
+        ]
+      }
+    ]
+  },
+  "Threads__不想生": {
+    "sampleCount": 40,
+    "words": [
+      {
+        "text": "小孩",
+        "value": 19,
+        "docCount": 14,
+        "commentIds": [
+          "C126",
+          "C156",
+          "C158",
+          "C162",
+          "C165"
+        ]
+      },
+      {
+        "text": "生小孩",
+        "value": 11,
+        "docCount": 9,
+        "commentIds": [
+          "C140",
+          "C156",
+          "C171",
+          "C197",
+          "C212"
+        ]
+      },
+      {
+        "text": "孩子",
+        "value": 6,
+        "docCount": 4,
+        "commentIds": [
+          "C138",
+          "C171",
+          "C180",
+          "C222"
+        ]
+      },
+      {
+        "text": "不想",
+        "value": 6,
+        "docCount": 6,
+        "commentIds": [
+          "C184",
+          "C197",
+          "C200",
+          "C204",
+          "C217"
+        ]
+      },
+      {
+        "text": "想要",
+        "value": 5,
+        "docCount": 5,
+        "commentIds": [
+          "C126",
+          "C179",
+          "C207",
+          "C213",
+          "C232"
+        ]
+      },
+      {
+        "text": "人生",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C126",
+          "C138",
+          "C158",
+          "C217"
+        ]
+      },
+      {
+        "text": "快樂",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C138",
+          "C168",
+          "C217",
+          "C228"
+        ]
+      },
+      {
+        "text": "這樣",
+        "value": 5,
+        "docCount": 5,
+        "commentIds": [
+          "C171",
+          "C179",
+          "C180",
+          "C212",
+          "C213"
+        ]
+      },
+      {
+        "text": "完全",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C126",
+          "C156",
+          "C212",
+          "C222"
+        ]
+      },
+      {
+        "text": "另一半",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C159",
+          "C171",
+          "C215"
+        ]
+      },
+      {
+        "text": "一生",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C168",
+          "C212",
+          "C217"
+        ]
+      },
+      {
+        "text": "而已",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C171",
+          "C204",
+          "C233"
+        ]
+      },
+      {
+        "text": "工作",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C196",
+          "C213",
+          "C215"
+        ]
+      },
+      {
+        "text": "身體",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C200",
+          "C222",
+          "C228"
+        ]
+      },
+      {
+        "text": "養寵物",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C126",
+          "C204",
+          "C235"
+        ]
+      },
+      {
+        "text": "希望",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C138",
+          "C171",
+          "C179"
+        ]
+      },
+      {
+        "text": "女生",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C140",
+          "C158",
+          "C217"
+        ]
+      },
+      {
+        "text": "結婚",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C140",
+          "C217"
+        ]
+      },
+      {
+        "text": "看到",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C156",
+          "C213"
+        ]
+      },
+      {
+        "text": "生育",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C156",
+          "C171",
+          "C215"
+        ]
+      },
+      {
+        "text": "台灣",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C158",
+          "C183",
+          "C205"
+        ]
+      },
+      {
+        "text": "一些",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C158",
+          "C171",
+          "C183"
+        ]
+      },
+      {
+        "text": "不婚不生",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C165",
+          "C168",
+          "C217"
+        ]
+      },
+      {
+        "text": "需要",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C171",
+          "C212"
+        ]
+      },
+      {
+        "text": "感覺",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C171",
+          "C213"
+        ]
+      },
+      {
+        "text": "無論",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C197",
+          "C207",
+          "C228"
+        ]
+      },
+      {
+        "text": "那麼",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C203",
+          "C217"
+        ]
+      },
+      {
+        "text": "靠北",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C203"
+        ]
+      },
+      {
+        "text": "考慮",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C222"
+        ]
+      },
+      {
+        "text": "照顧",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C126",
+          "C171"
+        ]
+      },
+      {
+        "text": "我會",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C138",
+          "C179"
+        ]
+      },
+      {
+        "text": "如何",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C138",
+          "C207"
+        ]
+      },
+      {
+        "text": "主要",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C140",
+          "C215"
+        ]
+      },
+      {
+        "text": "除非",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C140",
+          "C217"
+        ]
+      },
+      {
+        "text": "我怕",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C140",
+          "C204"
+        ]
+      },
+      {
+        "text": "繼續",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C147",
+          "C158"
+        ]
+      },
+      {
+        "text": "變少",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C149",
+          "C183"
+        ]
+      },
+      {
+        "text": "女性",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C156",
+          "C228"
+        ]
+      },
+      {
+        "text": "身上",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C156",
+          "C231"
+        ]
+      },
+      {
+        "text": "理由",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C156",
+          "C222"
+        ]
+      },
+      {
+        "text": "越來",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C158"
+        ]
+      },
+      {
+        "text": "不好",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C162",
+          "C225"
+        ]
+      },
+      {
+        "text": "不夠",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C165",
+          "C171"
+        ]
+      },
+      {
+        "text": "至少",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C171",
+          "C235"
+        ]
+      },
+      {
+        "text": "懷孕",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C171",
+          "C200"
+        ]
+      },
+      {
+        "text": "家庭",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C171"
+        ]
+      },
+      {
+        "text": "資源",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C171"
+        ]
+      },
+      {
+        "text": "家事",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C171",
+          "C237"
+        ]
+      },
+      {
+        "text": "很多",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C180",
+          "C213"
+        ]
+      },
+      {
+        "text": "心理",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C180",
+          "C228"
+        ]
+      },
+      {
+        "text": "人口",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C183"
+        ]
+      },
+      {
+        "text": "陌生人",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C184",
+          "C232"
+        ]
+      },
+      {
+        "text": "投資",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C186",
+          "C231"
+        ]
+      },
+      {
+        "text": "上班",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C196",
+          "C227"
+        ]
+      },
+      {
+        "text": "生活",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C196",
+          "C228"
+        ]
+      },
+      {
+        "text": "很大",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C197",
+          "C228"
+        ]
+      },
+      {
+        "text": "資本",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C197"
+        ]
+      },
+      {
+        "text": "金錢",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C197",
+          "C213"
+        ]
+      },
+      {
+        "text": "時間",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C197",
+          "C222"
+        ]
+      },
+      {
+        "text": "有點",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C200",
+          "C204"
+        ]
+      }
+    ]
+  },
+  "Threads__不敢生": {
+    "sampleCount": 28,
+    "words": [
+      {
+        "text": "小孩",
+        "value": 22,
+        "docCount": 9,
+        "commentIds": [
+          "C122",
+          "C124",
+          "C154",
+          "C174",
+          "C194"
+        ]
+      },
+      {
+        "text": "孩子",
+        "value": 9,
+        "docCount": 7,
+        "commentIds": [
+          "C122",
+          "C128",
+          "C174",
+          "C181",
+          "C191"
+        ]
+      },
+      {
+        "text": "不好",
+        "value": 5,
+        "docCount": 3,
+        "commentIds": [
+          "C122",
+          "C124",
+          "C194"
+        ]
+      },
+      {
+        "text": "生活",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C122",
+          "C174",
+          "C191",
+          "C218"
+        ]
+      },
+      {
+        "text": "教育",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C128",
+          "C181",
+          "C194",
+          "C218"
+        ]
+      },
+      {
+        "text": "父母",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C122",
+          "C173",
+          "C209"
+        ]
+      },
+      {
+        "text": "很多",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C173",
+          "C194",
+          "C209"
+        ]
+      },
+      {
+        "text": "擔心",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C122",
+          "C128"
+        ]
+      },
+      {
+        "text": "就算",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C124",
+          "C194",
+          "C201"
+        ]
+      },
+      {
+        "text": "或者",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C128",
+          "C177"
+        ]
+      },
+      {
+        "text": "還要",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C128",
+          "C209"
+        ]
+      },
+      {
+        "text": "社會",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C128",
+          "C170",
+          "C194"
+        ]
+      },
+      {
+        "text": "未來",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C170",
+          "C194",
+          "C206"
+        ]
+      },
+      {
+        "text": "生小孩",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C173",
+          "C181",
+          "C209"
+        ]
+      },
+      {
+        "text": "需要",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C173",
+          "C194",
+          "C209"
+        ]
+      },
+      {
+        "text": "思考",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C194"
+        ]
+      },
+      {
+        "text": "家庭",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C122",
+          "C124"
+        ]
+      },
+      {
+        "text": "健康",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C122"
+        ]
+      },
+      {
+        "text": "品質",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C122",
+          "C174"
+        ]
+      },
+      {
+        "text": "管理",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C124"
+        ]
+      },
+      {
+        "text": "童年",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C124",
+          "C181"
+        ]
+      },
+      {
+        "text": "而已",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C124",
+          "C209"
+        ]
+      },
+      {
+        "text": "我會",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C124",
+          "C174"
+        ]
+      },
+      {
+        "text": "人生",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C124",
+          "C223"
+        ]
+      },
+      {
+        "text": "信心",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C128"
+        ]
+      },
+      {
+        "text": "容易",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C128",
+          "C194"
+        ]
+      },
+      {
+        "text": "環境",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C128",
+          "C191"
+        ]
+      },
+      {
+        "text": "擔心會",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C128"
+        ]
+      },
+      {
+        "text": "遇到",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C128",
+          "C201"
+        ]
+      },
+      {
+        "text": "開銷",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C135",
+          "C209"
+        ]
+      },
+      {
+        "text": "出來",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C135",
+          "C194"
+        ]
+      },
+      {
+        "text": "生下",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C139",
+          "C209"
+        ]
+      },
+      {
+        "text": "一起",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C139",
+          "C218"
+        ]
+      },
+      {
+        "text": "開始",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C154",
+          "C194"
+        ]
+      },
+      {
+        "text": "資源",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C163",
+          "C194"
+        ]
+      },
+      {
+        "text": "害人",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C163",
+          "C209"
+        ]
+      },
+      {
+        "text": "想生",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C170",
+          "C201"
+        ]
+      },
+      {
+        "text": "政府補助",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C173"
+        ]
+      },
+      {
+        "text": "想要",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C174"
+        ]
+      },
+      {
+        "text": "基因",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C174",
+          "C194"
+        ]
+      },
+      {
+        "text": "人們",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C174"
+        ]
+      },
+      {
+        "text": "根本",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C174",
+          "C181"
+        ]
+      },
+      {
+        "text": "有把握",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C181",
+          "C223"
+        ]
+      },
+      {
+        "text": "不想",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C191",
+          "C206"
+        ]
+      },
+      {
+        "text": "一定",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C194"
+        ]
+      },
+      {
+        "text": "辦法",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C194",
+          "C218"
+        ]
+      },
+      {
+        "text": "保證",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C194",
+          "C218"
+        ]
+      },
+      {
+        "text": "認為",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C194"
+        ]
+      },
+      {
+        "text": "我現",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C201",
+          "C218"
+        ]
+      },
+      {
+        "text": "補助",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C209"
+        ]
+      },
+      {
+        "text": "經驗",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C122"
+        ]
+      },
+      {
+        "text": "包含",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C122"
+        ]
+      },
+      {
+        "text": "產後護理",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C122"
+        ]
+      },
+      {
+        "text": "之家",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C122"
+        ]
+      },
+      {
+        "text": "多半",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C122"
+        ]
+      },
+      {
+        "text": "違法",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C122"
+        ]
+      },
+      {
+        "text": "遵守",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C122"
+        ]
+      },
+      {
+        "text": "護嬰",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C122"
+        ]
+      },
+      {
+        "text": "保母",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C122"
+        ]
+      },
+      {
+        "text": "托嬰",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C122"
+        ]
+      }
+    ]
+  },
+  "Threads__兩者並陳": {
+    "sampleCount": 3,
+    "words": [
+      {
+        "text": "兩歲",
+        "value": 4,
+        "docCount": 1,
+        "commentIds": [
+          "C153"
+        ]
+      },
+      {
+        "text": "先生",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "幼兒園",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C131",
+          "C153"
+        ]
+      },
+      {
+        "text": "每天",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C131",
+          "C132"
+        ]
+      },
+      {
+        "text": "回家",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C131",
+          "C132"
+        ]
+      },
+      {
+        "text": "孩子",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "不夠",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C132"
+        ]
+      },
+      {
+        "text": "那麼",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C132"
+        ]
+      },
+      {
+        "text": "時間",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C132"
+        ]
+      },
+      {
+        "text": "小孩",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C132",
+          "C153"
+        ]
+      },
+      {
+        "text": "三歲",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C153"
+        ]
+      },
+      {
+        "text": "最大",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "理由",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "工時",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "太長",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "從古",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "至今",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "這樣",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "剛好",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "離家近",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "評價",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "不錯",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "準時",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "下班",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "狂飆",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "學校",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "門口",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "我兒",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "倒數",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "剛好換",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "接下",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "特休",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "梭哈",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "然後出",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "捷運站",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "一路",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "狂奔",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "到校",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "我想絕",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "大部分",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "家長",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "好好",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "陪伴",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "連時間",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "到底",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "想生",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C131"
+        ]
+      },
+      {
+        "text": "薪水",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C132"
+        ]
+      },
+      {
+        "text": "生活",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C132"
+        ]
+      },
+      {
+        "text": "物價",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C132"
+        ]
+      },
+      {
+        "text": "不敢",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C132"
+        ]
+      },
+      {
+        "text": "生小孩",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C132"
+        ]
+      },
+      {
+        "text": "工作",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C132"
+        ]
+      },
+      {
+        "text": "早出",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C132"
+        ]
+      },
+      {
+        "text": "晚歸",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C132"
+        ]
+      },
+      {
+        "text": "基本",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C132"
+        ]
+      },
+      {
+        "text": "加班",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C132"
+        ]
+      },
+      {
+        "text": "親子",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C132"
+        ]
+      },
+      {
+        "text": "互動",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C132"
+        ]
+      },
+      {
+        "text": "品質",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C132"
+        ]
+      },
+      {
+        "text": "重要",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C132"
+        ]
+      }
+    ]
+  },
+  "Dcard__全部": {
+    "sampleCount": 94,
+    "words": [
+      {
+        "text": "少子化",
+        "value": 49,
+        "docCount": 28,
+        "commentIds": [
+          "C004",
+          "C005",
+          "C006",
+          "C010",
+          "C014"
+        ]
+      },
+      {
+        "text": "台灣",
+        "value": 43,
+        "docCount": 13,
+        "commentIds": [
+          "C004",
+          "C015",
+          "C036",
+          "C049",
+          "C058"
+        ]
+      },
+      {
+        "text": "代工",
+        "value": 42,
+        "docCount": 5,
+        "commentIds": [
+          "C004",
+          "C036",
+          "C073",
+          "C082",
+          "C110"
+        ]
+      },
+      {
+        "text": "文化",
+        "value": 30,
+        "docCount": 4,
+        "commentIds": [
+          "C004",
+          "C073",
+          "C096",
+          "C110"
+        ]
+      },
+      {
+        "text": "小孩",
+        "value": 28,
+        "docCount": 15,
+        "commentIds": [
+          "C005",
+          "C021",
+          "C025",
+          "C028",
+          "C043"
+        ]
+      },
+      {
+        "text": "房價",
+        "value": 20,
+        "docCount": 11,
+        "commentIds": [
+          "C004",
+          "C019",
+          "C038",
+          "C055",
+          "C076"
+        ]
+      },
+      {
+        "text": "人口",
+        "value": 20,
+        "docCount": 13,
+        "commentIds": [
+          "C004",
+          "C006",
+          "C027",
+          "C048",
+          "C068"
+        ]
+      },
+      {
+        "text": "毒物",
+        "value": 19,
+        "docCount": 3,
+        "commentIds": [
+          "C004",
+          "C073",
+          "C110"
+        ]
+      },
+      {
+        "text": "科技",
+        "value": 18,
+        "docCount": 6,
+        "commentIds": [
+          "C004",
+          "C045",
+          "C047",
+          "C073",
+          "C082"
+        ]
+      },
+      {
+        "text": "社會",
+        "value": 16,
+        "docCount": 6,
+        "commentIds": [
+          "C004",
+          "C010",
+          "C046",
+          "C047",
+          "C096"
+        ]
+      },
+      {
+        "text": "輕人",
+        "value": 15,
+        "docCount": 9,
+        "commentIds": [
+          "C004",
+          "C013",
+          "C028",
+          "C073",
+          "C082"
+        ]
+      },
+      {
+        "text": "教育",
+        "value": 15,
+        "docCount": 9,
+        "commentIds": [
+          "C027",
+          "C043",
+          "C058",
+          "C075",
+          "C076"
+        ]
+      },
+      {
+        "text": "問題",
+        "value": 15,
+        "docCount": 8,
+        "commentIds": [
+          "C027",
+          "C038",
+          "C055",
+          "C071",
+          "C076"
+        ]
+      },
+      {
+        "text": "生育率",
+        "value": 14,
+        "docCount": 9,
+        "commentIds": [
+          "C004",
+          "C065",
+          "C067",
+          "C075",
+          "C078"
+        ]
+      },
+      {
+        "text": "半導體",
+        "value": 14,
+        "docCount": 5,
+        "commentIds": [
+          "C004",
+          "C066",
+          "C073",
+          "C082",
+          "C110"
+        ]
+      },
+      {
+        "text": "資本",
+        "value": 14,
+        "docCount": 4,
+        "commentIds": [
+          "C004",
+          "C069",
+          "C073",
+          "C110"
+        ]
+      },
+      {
+        "text": "生活",
+        "value": 14,
+        "docCount": 10,
+        "commentIds": [
+          "C004",
+          "C014",
+          "C028",
+          "C071",
+          "C073"
+        ]
+      },
+      {
+        "text": "很多",
+        "value": 13,
+        "docCount": 11,
+        "commentIds": [
+          "C003",
+          "C007",
+          "C010",
+          "C013",
+          "C038"
+        ]
+      },
+      {
+        "text": "奴役",
+        "value": 12,
+        "docCount": 4,
+        "commentIds": [
+          "C004",
+          "C073",
+          "C076",
+          "C110"
+        ]
+      },
+      {
+        "text": "政府",
+        "value": 12,
+        "docCount": 11,
+        "commentIds": [
+          "C004",
+          "C015",
+          "C033",
+          "C035",
+          "C052"
+        ]
+      },
+      {
+        "text": "生小孩",
+        "value": 12,
+        "docCount": 11,
+        "commentIds": [
+          "C015",
+          "C021",
+          "C034",
+          "C043",
+          "C050"
+        ]
+      },
+      {
+        "text": "一堆",
+        "value": 12,
+        "docCount": 10,
+        "commentIds": [
+          "C027",
+          "C029",
+          "C043",
+          "C058",
+          "C076"
+        ]
+      },
+      {
+        "text": "需要",
+        "value": 12,
+        "docCount": 7,
+        "commentIds": [
+          "C045",
+          "C047",
+          "C076",
+          "C082",
+          "C090"
+        ]
+      },
+      {
+        "text": "高度",
+        "value": 11,
+        "docCount": 6,
+        "commentIds": [
+          "C004",
+          "C045",
+          "C073",
+          "C082",
+          "C096"
+        ]
+      },
+      {
+        "text": "家庭",
+        "value": 11,
+        "docCount": 8,
+        "commentIds": [
+          "C004",
+          "C008",
+          "C021",
+          "C069",
+          "C073"
+        ]
+      },
+      {
+        "text": "發展",
+        "value": 11,
+        "docCount": 5,
+        "commentIds": [
+          "C004",
+          "C073",
+          "C078",
+          "C096",
+          "C110"
+        ]
+      },
+      {
+        "text": "選擇",
+        "value": 11,
+        "docCount": 9,
+        "commentIds": [
+          "C004",
+          "C042",
+          "C067",
+          "C071",
+          "C073"
+        ]
+      },
+      {
+        "text": "國家",
+        "value": 11,
+        "docCount": 10,
+        "commentIds": [
+          "C014",
+          "C023",
+          "C041",
+          "C047",
+          "C065"
+        ]
+      },
+      {
+        "text": "未來",
+        "value": 10,
+        "docCount": 8,
+        "commentIds": [
+          "C002",
+          "C014",
+          "C020",
+          "C035",
+          "C047"
+        ]
+      },
+      {
+        "text": "全球",
+        "value": 10,
+        "docCount": 5,
+        "commentIds": [
+          "C004",
+          "C058",
+          "C073",
+          "C096",
+          "C110"
+        ]
+      },
+      {
+        "text": "環境",
+        "value": 10,
+        "docCount": 5,
+        "commentIds": [
+          "C004",
+          "C071",
+          "C073",
+          "C083",
+          "C110"
+        ]
+      },
+      {
+        "text": "生育",
+        "value": 10,
+        "docCount": 9,
+        "commentIds": [
+          "C004",
+          "C044",
+          "C073",
+          "C082",
+          "C083"
+        ]
+      },
+      {
+        "text": "土地",
+        "value": 10,
+        "docCount": 5,
+        "commentIds": [
+          "C004",
+          "C073",
+          "C076",
+          "C083",
+          "C110"
+        ]
+      },
+      {
+        "text": "品牌",
+        "value": 10,
+        "docCount": 3,
+        "commentIds": [
+          "C004",
+          "C073",
+          "C110"
+        ]
+      },
+      {
+        "text": "自主",
+        "value": 10,
+        "docCount": 4,
+        "commentIds": [
+          "C004",
+          "C015",
+          "C073",
+          "C110"
+        ]
+      },
+      {
+        "text": "AI",
+        "value": 9,
+        "docCount": 8,
+        "commentIds": [
+          "C003",
+          "C004",
+          "C045",
+          "C047",
+          "C048"
+        ]
+      },
+      {
+        "text": "產業",
+        "value": 9,
+        "docCount": 5,
+        "commentIds": [
+          "C004",
+          "C047",
+          "C073",
+          "C082",
+          "C110"
+        ]
+      },
+      {
+        "text": "高壓",
+        "value": 9,
+        "docCount": 3,
+        "commentIds": [
+          "C004",
+          "C073",
+          "C110"
+        ]
+      },
+      {
+        "text": "這種",
+        "value": 9,
+        "docCount": 7,
+        "commentIds": [
+          "C004",
+          "C015",
+          "C046",
+          "C076",
+          "C103"
+        ]
+      },
+      {
+        "text": "體制",
+        "value": 9,
+        "docCount": 3,
+        "commentIds": [
+          "C004",
+          "C073",
+          "C110"
+        ]
+      },
+      {
+        "text": "韓國",
+        "value": 9,
+        "docCount": 4,
+        "commentIds": [
+          "C004",
+          "C069",
+          "C073",
+          "C096"
+        ]
+      },
+      {
+        "text": "資源",
+        "value": 9,
+        "docCount": 5,
+        "commentIds": [
+          "C004",
+          "C073",
+          "C101",
+          "C108",
+          "C110"
+        ]
+      },
+      {
+        "text": "導致",
+        "value": 9,
+        "docCount": 9,
+        "commentIds": [
+          "C004",
+          "C038",
+          "C058",
+          "C069",
+          "C074"
+        ]
+      },
+      {
+        "text": "不生",
+        "value": 9,
+        "docCount": 6,
+        "commentIds": [
+          "C033",
+          "C067",
+          "C076",
+          "C078",
+          "C096"
+        ]
+      },
+      {
+        "text": "物價",
+        "value": 9,
+        "docCount": 6,
+        "commentIds": [
+          "C038",
+          "C055",
+          "C073",
+          "C082",
+          "C095"
+        ]
+      },
+      {
+        "text": "時代",
+        "value": 9,
+        "docCount": 4,
+        "commentIds": [
+          "C045",
+          "C058",
+          "C082",
+          "C116"
+        ]
+      },
+      {
+        "text": "台積",
+        "value": 8,
+        "docCount": 3,
+        "commentIds": [
+          "C004",
+          "C055",
+          "C073"
+        ]
+      },
+      {
+        "text": "生理",
+        "value": 8,
+        "docCount": 3,
+        "commentIds": [
+          "C004",
+          "C073",
+          "C110"
+        ]
+      },
+      {
+        "text": "根本",
+        "value": 8,
+        "docCount": 8,
+        "commentIds": [
+          "C004",
+          "C047",
+          "C067",
+          "C073",
+          "C082"
+        ]
+      },
+      {
+        "text": "所有",
+        "value": 8,
+        "docCount": 6,
+        "commentIds": [
+          "C004",
+          "C058",
+          "C073",
+          "C083",
+          "C110"
+        ]
+      },
+      {
+        "text": "一定",
+        "value": 8,
+        "docCount": 8,
+        "commentIds": [
+          "C035",
+          "C038",
+          "C058",
+          "C065",
+          "C078"
+        ]
+      },
+      {
+        "text": "觀念",
+        "value": 8,
+        "docCount": 6,
+        "commentIds": [
+          "C038",
+          "C065",
+          "C073",
+          "C085",
+          "C114"
+        ]
+      },
+      {
+        "text": "反而",
+        "value": 8,
+        "docCount": 7,
+        "commentIds": [
+          "C054",
+          "C065",
+          "C076",
+          "C085",
+          "C096"
+        ]
+      },
+      {
+        "text": "全面",
+        "value": 8,
+        "docCount": 2,
+        "commentIds": [
+          "C073",
+          "C110"
+        ]
+      },
+      {
+        "text": "低薪",
+        "value": 7,
+        "docCount": 5,
+        "commentIds": [
+          "C001",
+          "C004",
+          "C007",
+          "C073",
+          "C076"
+        ]
+      },
+      {
+        "text": "美日",
+        "value": 7,
+        "docCount": 3,
+        "commentIds": [
+          "C004",
+          "C073",
+          "C110"
+        ]
+      },
+      {
+        "text": "生物",
+        "value": 7,
+        "docCount": 3,
+        "commentIds": [
+          "C004",
+          "C073",
+          "C110"
+        ]
+      },
+      {
+        "text": "高房價",
+        "value": 7,
+        "docCount": 6,
+        "commentIds": [
+          "C004",
+          "C035",
+          "C067",
+          "C073",
+          "C096"
+        ]
+      },
+      {
+        "text": "機器",
+        "value": 7,
+        "docCount": 6,
+        "commentIds": [
+          "C004",
+          "C047",
+          "C067",
+          "C073",
+          "C106"
+        ]
+      },
+      {
+        "text": "以前",
+        "value": 7,
+        "docCount": 5,
+        "commentIds": [
+          "C013",
+          "C021",
+          "C038",
+          "C058",
+          "C075"
+        ]
+      }
+    ]
+  },
+  "Dcard__不想生": {
+    "sampleCount": 28,
+    "words": [
+      {
+        "text": "少子化",
+        "value": 12,
+        "docCount": 7,
+        "commentIds": [
+          "C005",
+          "C006",
+          "C014",
+          "C015",
+          "C065"
+        ]
+      },
+      {
+        "text": "小孩",
+        "value": 9,
+        "docCount": 6,
+        "commentIds": [
+          "C005",
+          "C021",
+          "C025",
+          "C028",
+          "C076"
+        ]
+      },
+      {
+        "text": "生小孩",
+        "value": 8,
+        "docCount": 8,
+        "commentIds": [
+          "C015",
+          "C021",
+          "C034",
+          "C050",
+          "C065"
+        ]
+      },
+      {
+        "text": "人口",
+        "value": 6,
+        "docCount": 5,
+        "commentIds": [
+          "C006",
+          "C048",
+          "C068",
+          "C076",
+          "C085"
+        ]
+      },
+      {
+        "text": "未來",
+        "value": 6,
+        "docCount": 4,
+        "commentIds": [
+          "C014",
+          "C035",
+          "C047",
+          "C076"
+        ]
+      },
+      {
+        "text": "需要",
+        "value": 6,
+        "docCount": 3,
+        "commentIds": [
+          "C045",
+          "C047",
+          "C076"
+        ]
+      },
+      {
+        "text": "女人",
+        "value": 6,
+        "docCount": 3,
+        "commentIds": [
+          "C075",
+          "C078",
+          "C106"
+        ]
+      },
+      {
+        "text": "不用",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C009",
+          "C033",
+          "C076",
+          "C114"
+        ]
+      },
+      {
+        "text": "生活",
+        "value": 5,
+        "docCount": 3,
+        "commentIds": [
+          "C014",
+          "C028",
+          "C076"
+        ]
+      },
+      {
+        "text": "反而",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C054",
+          "C065",
+          "C076",
+          "C085"
+        ]
+      },
+      {
+        "text": "教育",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C075",
+          "C076",
+          "C078",
+          "C106"
+        ]
+      },
+      {
+        "text": "問題",
+        "value": 5,
+        "docCount": 2,
+        "commentIds": [
+          "C076",
+          "C093"
+        ]
+      },
+      {
+        "text": "工作",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C014",
+          "C021",
+          "C075",
+          "C078"
+        ]
+      },
+      {
+        "text": "國家",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C014",
+          "C047",
+          "C065",
+          "C078"
+        ]
+      },
+      {
+        "text": "外勞",
+        "value": 4,
+        "docCount": 2,
+        "commentIds": [
+          "C015",
+          "C076"
+        ]
+      },
+      {
+        "text": "那麼",
+        "value": 4,
+        "docCount": 2,
+        "commentIds": [
+          "C045",
+          "C047"
+        ]
+      },
+      {
+        "text": "不到",
+        "value": 4,
+        "docCount": 1,
+        "commentIds": [
+          "C076"
+        ]
+      },
+      {
+        "text": "一堆",
+        "value": 4,
+        "docCount": 2,
+        "commentIds": [
+          "C076",
+          "C093"
+        ]
+      },
+      {
+        "text": "年薪",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C014",
+          "C035",
+          "C114"
+        ]
+      },
+      {
+        "text": "這個",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C015",
+          "C076"
+        ]
+      },
+      {
+        "text": "女性",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C015",
+          "C085"
+        ]
+      },
+      {
+        "text": "政府",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C015",
+          "C033",
+          "C035"
+        ]
+      },
+      {
+        "text": "女生",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C021",
+          "C114"
+        ]
+      },
+      {
+        "text": "這樣",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C021",
+          "C025"
+        ]
+      },
+      {
+        "text": "認識",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C025",
+          "C054",
+          "C114"
+        ]
+      },
+      {
+        "text": "不生",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C033",
+          "C076",
+          "C078"
+        ]
+      },
+      {
+        "text": "養兒",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C034",
+          "C065"
+        ]
+      },
+      {
+        "text": "目前",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C035",
+          "C076"
+        ]
+      },
+      {
+        "text": "身邊",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C035",
+          "C076",
+          "C114"
+        ]
+      },
+      {
+        "text": "一定",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C035",
+          "C065",
+          "C078"
+        ]
+      },
+      {
+        "text": "進步",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C045",
+          "C065",
+          "C078"
+        ]
+      },
+      {
+        "text": "AI",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C045",
+          "C047",
+          "C048"
+        ]
+      },
+      {
+        "text": "時間",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C054",
+          "C062",
+          "C076"
+        ]
+      },
+      {
+        "text": "小孩子",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C062"
+        ]
+      },
+      {
+        "text": "觀念",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C065",
+          "C085",
+          "C114"
+        ]
+      },
+      {
+        "text": "生育率",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C065",
+          "C075",
+          "C078"
+        ]
+      },
+      {
+        "text": "天職",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C075"
+        ]
+      },
+      {
+        "text": "苟官",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C076"
+        ]
+      },
+      {
+        "text": "只要",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C076"
+        ]
+      },
+      {
+        "text": "奴役",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C076"
+        ]
+      },
+      {
+        "text": "只能",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C076"
+        ]
+      },
+      {
+        "text": "相互",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C076"
+        ]
+      },
+      {
+        "text": "不爽",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C076"
+        ]
+      },
+      {
+        "text": "不婚不生",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C076",
+          "C114"
+        ]
+      },
+      {
+        "text": "煩惱",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C076"
+        ]
+      },
+      {
+        "text": "想生",
+        "value": 3,
+        "docCount": 1,
+        "commentIds": [
+          "C076"
+        ]
+      },
+      {
+        "text": "解決",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C005",
+          "C035"
+        ]
+      },
+      {
+        "text": "擔心",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C006"
+        ]
+      },
+      {
+        "text": "取代",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C006",
+          "C048"
+        ]
+      },
+      {
+        "text": "中國",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C006",
+          "C033"
+        ]
+      },
+      {
+        "text": "少管",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C009",
+          "C015"
+        ]
+      },
+      {
+        "text": "閒事",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C009",
+          "C015"
+        ]
+      },
+      {
+        "text": "附近",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C014",
+          "C076"
+        ]
+      },
+      {
+        "text": "政策",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C015"
+        ]
+      },
+      {
+        "text": "方向",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C015",
+          "C076"
+        ]
+      },
+      {
+        "text": "這種",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C015",
+          "C076"
+        ]
+      },
+      {
+        "text": "謝謝",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C015",
+          "C033"
+        ]
+      },
+      {
+        "text": "喜歡",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C015",
+          "C034"
+        ]
+      },
+      {
+        "text": "台灣",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C015",
+          "C085"
+        ]
+      },
+      {
+        "text": "以前",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C021",
+          "C075"
+        ]
+      }
+    ]
+  },
+  "Dcard__不敢生": {
+    "sampleCount": 16,
+    "words": [
+      {
+        "text": "很多",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C007",
+          "C038",
+          "C055",
+          "C115"
+        ]
+      },
+      {
+        "text": "不敢生",
+        "value": 5,
+        "docCount": 4,
+        "commentIds": [
+          "C042",
+          "C055",
+          "C074",
+          "C115"
+        ]
+      },
+      {
+        "text": "房價",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C019",
+          "C038",
+          "C055"
+        ]
+      },
+      {
+        "text": "加上",
+        "value": 4,
+        "docCount": 4,
+        "commentIds": [
+          "C036",
+          "C067",
+          "C071",
+          "C105"
+        ]
+      },
+      {
+        "text": "選擇",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C042",
+          "C067",
+          "C071"
+        ]
+      },
+      {
+        "text": "小孩",
+        "value": 4,
+        "docCount": 3,
+        "commentIds": [
+          "C055",
+          "C067",
+          "C101"
+        ]
+      },
+      {
+        "text": "交通",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C008",
+          "C071",
+          "C115"
+        ]
+      },
+      {
+        "text": "一堆",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C029",
+          "C101",
+          "C115"
+        ]
+      },
+      {
+        "text": "台灣",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C036",
+          "C115"
+        ]
+      },
+      {
+        "text": "問題",
+        "value": 3,
+        "docCount": 3,
+        "commentIds": [
+          "C038",
+          "C055",
+          "C071"
+        ]
+      },
+      {
+        "text": "越來",
+        "value": 3,
+        "docCount": 2,
+        "commentIds": [
+          "C038",
+          "C055"
+        ]
+      },
+      {
+        "text": "詐騙",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C008",
+          "C115"
+        ]
+      },
+      {
+        "text": "房子",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C008",
+          "C055"
+        ]
+      },
+      {
+        "text": "想生",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C008",
+          "C055"
+        ]
+      },
+      {
+        "text": "愛生",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C008",
+          "C115"
+        ]
+      },
+      {
+        "text": "承諾",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C029"
+        ]
+      },
+      {
+        "text": "做到",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C029"
+        ]
+      },
+      {
+        "text": "開始",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C036"
+        ]
+      },
+      {
+        "text": "原因",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C038",
+          "C055"
+        ]
+      },
+      {
+        "text": "總是",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C038"
+        ]
+      },
+      {
+        "text": "一定",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C038",
+          "C115"
+        ]
+      },
+      {
+        "text": "物價",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C038",
+          "C055"
+        ]
+      },
+      {
+        "text": "導致",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C038",
+          "C074"
+        ]
+      },
+      {
+        "text": "看不到",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C038",
+          "C115"
+        ]
+      },
+      {
+        "text": "少子化",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C055",
+          "C067"
+        ]
+      },
+      {
+        "text": "每個",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C055",
+          "C067"
+        ]
+      },
+      {
+        "text": "高房價",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C067",
+          "C115"
+        ]
+      },
+      {
+        "text": "希望",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C067",
+          "C115"
+        ]
+      },
+      {
+        "text": "不生",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C067"
+        ]
+      },
+      {
+        "text": "生育率",
+        "value": 2,
+        "docCount": 1,
+        "commentIds": [
+          "C067"
+        ]
+      },
+      {
+        "text": "外勞",
+        "value": 2,
+        "docCount": 2,
+        "commentIds": [
+          "C074",
+          "C105"
+        ]
+      },
+      {
+        "text": "低薪",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C007"
+        ]
+      },
+      {
+        "text": "四萬仔",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C007"
+        ]
+      },
+      {
+        "text": "自以",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C007"
+        ]
+      },
+      {
+        "text": "這有",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C007"
+        ]
+      },
+      {
+        "text": "大環境",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C008"
+        ]
+      },
+      {
+        "text": "毒品",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C008"
+        ]
+      },
+      {
+        "text": "又爛",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C008"
+        ]
+      },
+      {
+        "text": "薪水",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C008"
+        ]
+      },
+      {
+        "text": "比國外",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C008"
+        ]
+      },
+      {
+        "text": "車子",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C008"
+        ]
+      },
+      {
+        "text": "牛奶",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C008"
+        ]
+      },
+      {
+        "text": "家庭",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C008"
+        ]
+      },
+      {
+        "text": "所得",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C008"
+        ]
+      },
+      {
+        "text": "過得",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C008"
+        ]
+      },
+      {
+        "text": "舒服",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C008"
+        ]
+      },
+      {
+        "text": "很怕",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C012"
+        ]
+      },
+      {
+        "text": "中國要",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C012"
+        ]
+      },
+      {
+        "text": "打過",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C012"
+        ]
+      },
+      {
+        "text": "尤其",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C012"
+        ]
+      },
+      {
+        "text": "台北",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C012"
+        ]
+      },
+      {
+        "text": "政策",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C029"
+        ]
+      },
+      {
+        "text": "炒地皮",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C029"
+        ]
+      },
+      {
+        "text": "一次",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C029"
+        ]
+      },
+      {
+        "text": "選舉給",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C029"
+        ]
+      },
+      {
+        "text": "幾件",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C029"
+        ]
+      },
+      {
+        "text": "就算",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C029"
+        ]
+      },
+      {
+        "text": "確定",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C029"
+        ]
+      },
+      {
+        "text": "那個",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C029"
+        ]
+      },
+      {
+        "text": "當初給",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C029"
+        ]
+      }
+    ]
+  },
+  "Dcard__兩者並陳": {
+    "sampleCount": 1,
+    "words": [
+      {
+        "text": "娛樂性",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C013"
+        ]
+      },
+      {
+        "text": "質多",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C013"
+        ]
+      },
+      {
+        "text": "輕人",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C013"
+        ]
+      },
+      {
+        "text": "享受",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C013"
+        ]
+      },
+      {
+        "text": "通膨",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C013"
+        ]
+      },
+      {
+        "text": "太誇張",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C013"
+        ]
+      },
+      {
+        "text": "以前",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C013"
+        ]
+      },
+      {
+        "text": "很多",
+        "value": 1,
+        "docCount": 1,
+        "commentIds": [
+          "C013"
+        ]
+      }
+    ]
+  }
+}

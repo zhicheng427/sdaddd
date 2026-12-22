@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #F7F5F0;
+  --color-surface: #EAE6DF;
+  --color-ink: #202522;
+  --color-muted: #5A605C;
+  --color-hairline: #D8D2C7;
+  --color-unwilling: #508BA2;
+  --color-afraid: #CE8351;
+  --color-both: #88799B;
+  --color-neutral-info: #A0A0A0;
+
+  --font-serif: "Noto Serif TC", "Songti TC", Georgia, serif;
+  --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --font-num: "Inter", "Noto Sans TC", system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  html {
+    background-color: #F7F5F0;
+    color: #202522;
+    font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.font-editorial {
+  font-family: "Noto Serif TC", "Songti TC", Georgia, serif;
+}
+
+.font-num {
+  font-family: "Inter", "Noto Sans TC", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle archival warm paper texture without heavy images */
+.paper-grain {
+  background-color: #F7F5F0;
+  background-image:
+    radial-gradient(circle at 18% 22%, rgba(206, 131, 81, 0.055) 0%, transparent 48%),
+    radial-gradient(circle at 82% 76%, rgba(80, 139, 162, 0.065) 0%, transparent 52%),
+    radial-gradient(rgba(32, 37, 34, 0.028) 0.75px, transparent 0.75px);
+  background-size: 100% 100%, 100% 100%, 22px 22px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
